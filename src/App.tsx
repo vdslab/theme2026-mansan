@@ -157,8 +157,32 @@ export default function App() {
       </div>
     </header>
     <div className={'workspace' + (sidebarOpen ? ' has-filters' : '') + (showDetails ? ' has-details' : '')}>
-      <aside className="panel filters explorer-panel" id="filter-panel" aria-label="探索と表示の設定" hidden={!sidebarOpen}>
-        <div className="panel-heading"><h2>探索パネル</h2><button className="close-sidebar" aria-label="操作パネルを閉じる" onClick={() => setSidebarOpen(false)}>‹</button></div>
+      <section className="panel graph" ref={graphRef} aria-label="ネットワーク可視化">
+        <div className="graph-header">
+          <div className="graph-title"><div><h2>関係グラフ</h2><p>固定配置プレビュー</p></div></div>
+          <div className="graph-counts" aria-live="polite"><strong>{nodes.length}<small> / {allNodes.length} 体</small></strong><span>{links.length} / {allLinks.length} エッジ</span></div>
+          {current && !detailsOpen && <button onClick={() => setDetailsOpen(true)}>詳細を開く</button>}
+        </div>
+        <div className="graph-stage"
+          onPointerDown={event => {
+            if (event.button !== 0 || (event.target as HTMLElement).closest('button, input, output, .explorer-slot')) return
+            dragRef.current = { pointer: event.pointerId, x: event.clientX, y: event.clientY, startX: offset.x, startY: offset.y }
+            event.currentTarget.setPointerCapture(event.pointerId)
+          }}
+          onPointerMove={event => {
+            const drag = dragRef.current
+            if (drag?.pointer === event.pointerId) setOffset({ x: drag.startX + event.clientX - drag.x, y: drag.startY + event.clientY - drag.y })
+          }}
+          onPointerUp={() => { dragRef.current = null }} onPointerCancel={() => { dragRef.current = null }} onLostPointerCapture={() => { dragRef.current = null }}>
+      <button className="explorer-toggle" aria-expanded={sidebarOpen} aria-controls="filter-panel"
+        aria-label={sidebarOpen ? '探索パネルを閉じる' : '探索パネルを開く'}
+        aria-describedby="explorer-toggle-tooltip" onClick={() => setSidebarOpen(!sidebarOpen)}>
+        <span className="explorer-toggle-icon" aria-hidden="true">☰</span>
+        <span className="explorer-toggle-tooltip" role="tooltip" id="explorer-toggle-tooltip">{sidebarOpen ? '探索パネルを閉じる' : '探索パネルを開く'}</span>
+      </button>
+      <div className="explorer-slot" inert={!sidebarOpen} aria-hidden={!sidebarOpen}>
+      <aside className="panel filters explorer-panel" id="filter-panel" aria-label="探索と表示の設定">
+        <div className="panel-heading"><h2>探索パネル</h2></div>
         <div className="sidebar-tabs" role="tablist" aria-label="設定の種類">
           {tabs.map((item, index) => <button role="tab" id={'tab-' + item.id} aria-controls={'panel-' + item.id} aria-selected={tab === item.id} tabIndex={tab === item.id ? 0 : -1} key={item.id} onClick={() => setTab(item.id)}
             onKeyDown={event => {
@@ -191,24 +215,8 @@ export default function App() {
           </section>
         </div>
       </aside>
-      <section className="panel graph" ref={graphRef} aria-label="ネットワーク可視化">
-        <div className="graph-header">
-          <div className="graph-title"><div><h2>関係グラフ</h2><p>固定配置プレビュー</p></div></div>
-          <div className="graph-counts" aria-live="polite"><strong>{nodes.length}<small> / {allNodes.length} 体</small></strong><span>{links.length} / {allLinks.length} エッジ</span></div>
-          {!sidebarOpen && <button onClick={() => setSidebarOpen(true)}>操作パネルを開く</button>}
-          {current && !detailsOpen && <button onClick={() => setDetailsOpen(true)}>詳細を開く</button>}
-        </div>
-        <div className="graph-stage"
-          onPointerDown={event => {
-            if (event.button !== 0 || (event.target as HTMLElement).closest('button, input, output')) return
-            dragRef.current = { pointer: event.pointerId, x: event.clientX, y: event.clientY, startX: offset.x, startY: offset.y }
-            event.currentTarget.setPointerCapture(event.pointerId)
-          }}
-          onPointerMove={event => {
-            const drag = dragRef.current
-            if (drag?.pointer === event.pointerId) setOffset({ x: drag.startX + event.clientX - drag.x, y: drag.startY + event.clientY - drag.y })
-          }}
-          onPointerUp={() => { dragRef.current = null }} onPointerCancel={() => { dragRef.current = null }} onLostPointerCapture={() => { dragRef.current = null }}>
+      </div>
+
           <div className="graph-toolbar" role="toolbar" aria-label="グラフの操作">
             <button aria-label="拡大" title="拡大" disabled={scale >= 2} onClick={() => setScale(Math.min(2, scale + .2))}>＋</button>
             <output aria-label="拡大率">{Math.round(scale * 100)}%</output>
