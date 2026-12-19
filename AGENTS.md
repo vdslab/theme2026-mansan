@@ -42,6 +42,7 @@ git switch -c feature/force-graph
 
 ## 実装と文書の更新
 
+- READMEのディレクトリ構成は目安とする。メンバーもAIも、担当作業に必要なディレクトリを事前確認なしで追加できる。
 - 既存のコードの書式と命名に合わせる。共有データの形式を変更する場合は、生成処理・描画・UIへの影響を確認する。
 - 仕様、担当、日程などが変わったら [PROJECT_OVERVIEW.md](PROJECT_OVERVIEW.md) を更新する。環境構築や起動方法の変更は [README.md](README.md) に反映する。実装に伴う文書変更は同じPull Requestに含める。
 
