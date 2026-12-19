@@ -8,3 +8,5 @@ dist/
 *.log
 __pycache__/
 .venv/
+
+/data/raw/wikidata/
