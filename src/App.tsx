@@ -1,111 +1,250 @@
-import { useEffect, useState } from 'react'
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { GraphPreview } from './components/GraphPreview'
+import { ForceSettings } from './components/ForceSettings'
+import { ExplorerFilters } from './components/ExplorerFilters'
+import { InteractiveLegend } from './components/InteractiveLegend'
+import { cultureNames, kindNames, matches, relationNames, toggleAttribute } from './components/filterState'
+import type { AttributeMode, Selection } from './components/filterState'
 import type { GraphData } from './types/graph'
 import './styles/workspace.css'
 
-const cultureNames: Record<string, string> = { greek: 'ギリシャ神話', norse: '北欧神話' }
-const kindNames: Record<string, string> = { deity: '神', titan: 'ティタン', monster: '怪物' }
-const relationNames: Record<string, string> = {
-  parentOf: '親子', siblingOf: 'きょうだい', spouseOf: '婚姻', enemyOf: '敵対',
-}
+const Preview = memo(GraphPreview)
+const emptyData: GraphData = { nodes: [], links: [] }
+type Tab = 'filters' | 'forces' | 'display'
+const tabs: { id: Tab; name: string }[] = [{ id: 'filters', name: '絞り込み' }, { id: 'forces', name: '力学モデル' }, { id: 'display', name: '表示設定' }]
 
 async function loadSample(signal: AbortSignal): Promise<GraphData> {
   const response = await fetch(import.meta.env.BASE_URL + 'data/sample-greek.json', { signal })
   if (!response.ok) throw new Error('Sample request failed')
   const data: GraphData = await response.json()
   if (!Array.isArray(data.nodes) || !Array.isArray(data.links)) throw new Error('Invalid sample')
-  return {
-    nodes: data.nodes.map(node => ({ ...node, domains: node.domains ?? null })),
-    links: data.links,
-  }
+  return { nodes: data.nodes.map(node => ({ ...node, domains: node.domains ?? null })), links: data.links }
 }
 
 export default function App() {
   const [data, setData] = useState<GraphData>()
   const [error, setError] = useState(false)
-  const [selectedId, setSelectedId] = useState('greek:zeus')
-  const [culture, setCulture] = useState('')
-  const [kind, setKind] = useState('')
+  const [selectedId, setSelectedId] = useState<string>()
+  const [cultures, setCultures] = useState<Selection>(null)
+  const [kinds, setKinds] = useState<Selection>(null)
+  const [domains, setDomains] = useState<Selection>(null)
+  const [relations, setRelations] = useState<Selection>(null)
+  const [attributeMode, setAttributeMode] = useState<AttributeMode>('or')
   const [query, setQuery] = useState('')
-  const [relation, setRelation] = useState('')
+  const [resetVersion, setResetVersion] = useState(0)
+  const [tab, setTab] = useState<Tab>('filters')
+  const [sidebarOpen, setSidebarOpen] = useState(true)
+  const [detailsOpen, setDetailsOpen] = useState(true)
+  const [showLabels, setShowLabels] = useState(true)
+  const [showLegend, setShowLegend] = useState(true)
+  const [nodeSize, setNodeSize] = useState(19)
+  const [scale, setScale] = useState(1)
+  const [offset, setOffset] = useState({ x: 0, y: 0 })
+  const dragRef = useRef<{ pointer: number; x: number; y: number; startX: number; startY: number } | null>(null)
+  const [theme, setTheme] = useState(() => {
+    try { return localStorage.getItem('myth-theme') === 'light' ? 'light' : 'dark' }
+    catch { return 'dark' }
+  })
+  const [fullscreen, setFullscreen] = useState(false)
+  const [toolbarError, setToolbarError] = useState('')
+  const graphRef = useRef<HTMLElement>(null)
 
   useEffect(() => {
     const controller = new AbortController()
-    loadSample(controller.signal).then(setData).catch(() => {
-      if (!controller.signal.aborted) setError(true)
-    })
+    loadSample(controller.signal).then(setData).catch(() => { if (!controller.signal.aborted) setError(true) })
     return () => controller.abort()
   }, [])
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme
+    try { localStorage.setItem('myth-theme', theme) } catch { /* Storage may be unavailable. */ }
+  }, [theme])
+  useEffect(() => {
+    const change = () => setFullscreen(document.fullscreenElement === graphRef.current)
+    document.addEventListener('fullscreenchange', change)
+    return () => document.removeEventListener('fullscreenchange', change)
+  }, [])
 
-  const allNodes = data?.nodes ?? []
-  const cultures = [...new Set(allNodes.map(node => node.mythology))]
-  const kinds = [...new Set(allNodes.map(node => node.kind))]
-  const relations = [...new Set((data?.links ?? []).map(link => link.type))]
-  const nodes = allNodes.filter(node => (!culture || node.mythology === culture)
-    && (!kind || node.kind === kind)
-    && [node.name, node.description, ...(node.domains ?? [])].join(' ').toLowerCase().includes(query.trim().toLowerCase()))
-  const byId = new Map(nodes.map(node => [node.id, node]))
-  const links = (data?.links ?? []).filter(link => byId.has(link.source)
-    && byId.has(link.target) && (!relation || link.type === relation))
-  const current = byId.get(selectedId)
-  const connections = links.filter(link => link.source === selectedId || link.target === selectedId)
+  const allNodes = data?.nodes ?? emptyData.nodes
+  const allLinks = data?.links ?? emptyData.links
+  const catalog = useMemo(() => {
+    const cultureCounts: Record<string, number> = {}
+    const kindCounts: Record<string, number> = {}
+    const attributes = new Set<string>()
+    for (const node of allNodes) {
+      cultureCounts[node.mythology] = (cultureCounts[node.mythology] ?? 0) + 1
+      kindCounts[node.kind] = (kindCounts[node.kind] ?? 0) + 1
+      for (const attribute of node.domains ?? []) attributes.add(attribute)
+    }
+    return { cultures: Object.keys(cultureCounts), kinds: Object.keys(kindCounts),
+      attributes: [...attributes], relations: [...new Set(allLinks.map(link => link.type))], cultureCounts, kindCounts }
+  }, [allNodes, allLinks])
+  const contextNodes = useMemo(() => {
+    const cultureSet = cultures === null ? null : new Set(cultures)
+    const kindSet = kinds === null ? null : new Set(kinds)
+    const search = query.trim().toLowerCase()
+    return allNodes.filter(node => (cultureSet === null || cultureSet.has(node.mythology))
+      && (kindSet === null || kindSet.has(node.kind))
+      && [node.name, node.description, ...(node.domains ?? [])].join(' ').toLowerCase().includes(search))
+  }, [allNodes, cultures, kinds, query])
+  const attributeCounts = useMemo(() => {
+    const counts: Record<string, number> = {}
+    for (const node of contextNodes) for (const attribute of new Set(node.domains ?? [])) counts[attribute] = (counts[attribute] ?? 0) + 1
+    return counts
+  }, [contextNodes])
+  const nodes = useMemo(() => {
+    if (domains === null) return contextNodes
+    if (!domains.length) return []
+    return contextNodes.filter(node => {
+      const attributes = new Set(node.domains ?? [])
+      return attributeMode === 'and' ? domains.every(value => attributes.has(value)) : domains.some(value => attributes.has(value))
+    })
+  }, [contextNodes, domains, attributeMode])
+  const byId = useMemo(() => new Map(nodes.map(node => [node.id, node])), [nodes])
+  const links = useMemo(() => allLinks.filter(link => byId.has(link.source) && byId.has(link.target) && matches(relations, link.type)), [allLinks, byId, relations])
+  const relationCounts = useMemo(() => {
+    const counts: Record<string, number> = {}
+    for (const link of allLinks) if (byId.has(link.source) && byId.has(link.target)) counts[link.type] = (counts[link.type] ?? 0) + 1
+    return counts
+  }, [allLinks, byId])
+  const visibleCultures = useMemo(() => [...new Set(nodes.map(node => node.mythology))], [nodes])
+  // Match GraphPreview's existing alternating palette for the currently rendered groups.
+  const color = (value: string) => {
+    const visibleIndex = visibleCultures.indexOf(value)
+    const index = visibleIndex < 0 ? catalog.cultures.indexOf(value) : visibleIndex
+    return index % 2 === 0 ? '#e9ba78' : '#8fc8e8'
+  }
+  const current = selectedId ? byId.get(selectedId) : undefined
+  const connections = useMemo(() => links.filter(link => link.source === selectedId || link.target === selectedId), [links, selectedId])
+  const showDetails = !!current && detailsOpen
+  function resetFilters() {
+    setCultures(null); setKinds(null); setDomains(null); setRelations(null); setQuery(''); setAttributeMode('or'); setResetVersion(value => value + 1)
+  }
+  function resetView() { setScale(1); setOffset({ x: 0, y: 0 }) }
+  const selectNode = useCallback((id: string) => { setSelectedId(id); setDetailsOpen(true) }, [])
+  function resetDisplay() { setShowLabels(true); setShowLegend(true); setNodeSize(19); setTheme('dark'); resetView() }
+  async function toggleFullscreen() {
+    setToolbarError('')
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen()
+      else await graphRef.current?.requestFullscreen()
+    } catch { setToolbarError('全画面表示を開始できませんでした。ブラウザの設定をご確認ください。') }
+  }
+  const activeConditions: { key: string; label: string; clear: () => void }[] = []
+  if (query.trim()) activeConditions.push({ key: 'query', label: '検索 ' + query.trim(), clear: () => setQuery('') })
+  function addConditions(prefix: string, selection: Selection, names: Record<string, string>, setter: (value: Selection) => void) {
+    if (selection === null) return
+    if (!selection.length) activeConditions.push({ key: prefix, label: prefix + ' 選択なし', clear: () => setter(null) })
+    for (const value of selection) activeConditions.push({
+      key: prefix + value, label: prefix + ' ' + (names[value] ?? value),
+      clear: () => setter(selection.length === 1 ? null : selection.filter(item => item !== value)),
+    })
+  }
+  addConditions('神話', cultures, cultureNames, setCultures)
+  addConditions('分類', kinds, kindNames, setKinds)
+  addConditions('属性', domains, {}, setDomains)
+  addConditions('関係', relations, relationNames, setRelations)
 
-  return (
-    <main className="workspace-app">
-      <header className="masthead">
-        <div><p className="eyebrow">世界の神話</p><h1>神と怪物のネットワーク</h1></div>
-        <label>名前・属性で検索<input type="search" placeholder="Zeus、thunder など" value={query} onChange={event => setQuery(event.target.value)} /></label>
-      </header>
-      <div className="workspace">
-        <aside className="panel filters">
-          <h2>表示条件</h2>
-          <label>神話<select value={culture} onChange={event => setCulture(event.target.value)}>
-            <option value="">すべて</option>
-            {cultures.map(value => <option key={value} value={value}>{cultureNames[value] ?? value}</option>)}
-          </select></label>
-          <label>分類<select value={kind} onChange={event => setKind(event.target.value)}>
-            <option value="">すべて</option>
-            {kinds.map(value => <option key={value} value={value}>{kindNames[value] ?? value}</option>)}
-          </select></label>
-          <label>関係の種類<select value={relation} onChange={event => setRelation(event.target.value)}>
-            <option value="">すべて</option>
-            {relations.map(value => <option key={value} value={value}>{relationNames[value] ?? value}</option>)}
-          </select></label>
-          <button className="reset" onClick={() => { setCulture(''); setKind(''); setRelation(''); setQuery('') }}>絞り込みを解除</button>
-        </aside>
-        <section className="panel graph">
-          <div className="graph-header">
-            <div><h2>関係グラフ</h2><p>サンプルデータ · 固定配置</p></div>
-            {data && <p>{nodes.length}体 · {links.length}件の関係</p>}
-          </div>
-          {error ? <p className="status" role="alert">サンプルを読み込めませんでした。</p>
-            : !data ? <p className="status" role="status">読み込み中</p>
-            : nodes.length === 0 ? <p className="status">該当する登場者がいません。</p>
-            : <GraphPreview nodes={nodes} links={links} selectedId={current?.id} onSelect={setSelectedId} />}
-          <div className="legend">
-            <span>● 神</span><span>◆ ティタン</span><span>▲ 怪物</span><span>━ 物語上の関係</span>
-            {[...new Set(nodes.map(node => node.mythology))].map((value, index) =>
-              <span className={index % 2 === 0 ? 'gold-label' : 'blue-label'} key={value}>● {cultureNames[value] ?? value}</span>)}
-          </div>
-        </section>
-        <aside className="panel details">
-          <h2>登場者の詳細</h2>
-          {current ? <>
-            <p className="caption">{cultureNames[current.mythology] ?? current.mythology} / {kindNames[current.kind] ?? current.kind}</p>
-            <h3>{current.name}</h3>
-            {current.description && <p>{current.description}</p>}
-            <h4>属性</h4>
-            <div className="tags">{current.domains?.length
-              ? current.domains.map(tag => <span key={tag}>{tag}</span>) : '情報なし'}</div>
-            <h4>つながり</h4>
-            {connections.length ? <ul>{connections.map((link, index) => {
-              const other = byId.get(link.source === selectedId ? link.target : link.source)
-              return other && <li key={index}><button onClick={() => setSelectedId(other.id)}>{other.name}</button><span>{relationNames[link.type] ?? link.type}</span></li>
-            })}</ul> : <p>現在の表示条件では関係がありません。</p>}
-            {current.sourceUrl && <a href={current.sourceUrl} target="_blank" rel="noreferrer">出典を開く ↗</a>}
-          </> : <p>グラフから登場者を選んでください。</p>}
-        </aside>
+  return <main className="workspace-app">
+    <header className="masthead">
+      <div className="brand"><p className="eyebrow">世界の神話</p><h1>神と怪物の関係性と類似性</h1>
+        <p className="app-description">物語のつながりと属性から探索するネットワーク</p></div>
+      <label className="search-box"><span>名前・属性で検索</span>
+        <input type="search" placeholder="名前・説明・属性を検索…" value={query} onChange={event => setQuery(event.target.value)} /></label>
+      <button className="theme-toggle" aria-label={theme === 'dark' ? 'ライトモードに切り替え' : 'ダークモードに切り替え'} onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>{theme === 'dark' ? '☀ ライト' : '☾ ダーク'}</button>
+      <div className="applied-filters" aria-label="適用中のフィルター">
+        <span className="muted">適用中</span>{activeConditions.length ? activeConditions.map(condition =>
+          <button className="condition-chip" key={condition.key} onClick={condition.clear} aria-label={condition.label + 'を解除'}>{condition.label}<span aria-hidden="true">×</span></button>) : <span className="muted">すべてのデータ</span>}
       </div>
-    </main>
-  )
+    </header>
+    <div className={'workspace' + (sidebarOpen ? ' has-filters' : '') + (showDetails ? ' has-details' : '')}>
+      <aside className="panel filters explorer-panel" id="filter-panel" aria-label="探索と表示の設定" hidden={!sidebarOpen}>
+        <div className="panel-heading"><h2>探索パネル</h2><button className="close-sidebar" aria-label="操作パネルを閉じる" onClick={() => setSidebarOpen(false)}>‹</button></div>
+        <div className="sidebar-tabs" role="tablist" aria-label="設定の種類">
+          {tabs.map((item, index) => <button role="tab" id={'tab-' + item.id} aria-controls={'panel-' + item.id} aria-selected={tab === item.id} tabIndex={tab === item.id ? 0 : -1} key={item.id} onClick={() => setTab(item.id)}
+            onKeyDown={event => {
+              let next = index
+              if (event.key === 'ArrowRight') next = (index + 1) % tabs.length
+              else if (event.key === 'ArrowLeft') next = (index + tabs.length - 1) % tabs.length
+              else if (event.key === 'Home') next = 0
+              else if (event.key === 'End') next = tabs.length - 1
+              else return
+              event.preventDefault(); setTab(tabs[next].id)
+              document.getElementById('tab-' + tabs[next].id)?.focus()
+            }}>{item.name}</button>)}
+        </div>
+        <div id="panel-filters" role="tabpanel" aria-labelledby="tab-filters" hidden={tab !== 'filters'}>
+          <ExplorerFilters resetVersion={resetVersion} cultures={catalog.cultures} kinds={catalog.kinds} attributes={catalog.attributes} relations={catalog.relations}
+            cultureSelection={cultures} kindSelection={kinds} attributeSelection={domains} relationSelection={relations}
+            onCultures={setCultures} onKinds={setKinds} onAttributes={setDomains} onRelations={setRelations}
+            attributeMode={attributeMode} onMode={setAttributeMode} cultureCounts={catalog.cultureCounts} kindCounts={catalog.kindCounts}
+            attributeCounts={attributeCounts} relationCounts={relationCounts} color={color} onReset={resetFilters} />
+        </div>
+        <div id="panel-forces" role="tabpanel" aria-labelledby="tab-forces" hidden={tab !== 'forces'}><ForceSettings /></div>
+        <div id="panel-display" role="tabpanel" aria-labelledby="tab-display" hidden={tab !== 'display'}>
+          <section className="display-settings"><h3>表示設定</h3>
+            <label>ノードの大きさ <output>{nodeSize}px</output><input type="range" min="8" max="32" value={nodeSize} onChange={event => setNodeSize(Number(event.target.value))} /></label>
+            <button aria-pressed={showLabels} onClick={() => setShowLabels(!showLabels)}>ノードラベル <span>{showLabels ? '表示中' : '非表示'}</span></button>
+            <button aria-pressed={showLegend} onClick={() => setShowLegend(!showLegend)}>凡例 <span>{showLegend ? '表示中' : '非表示'}</span></button>
+            <button onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>テーマ <span>{theme === 'dark' ? 'ダーク' : 'ライト'}</span></button>
+            <button disabled={!document.fullscreenEnabled} onClick={toggleFullscreen}>{fullscreen ? '全画面表示を終了' : '全画面表示'}</button>
+            <button className="reset" onClick={resetDisplay}>表示設定をリセット</button>
+          </section>
+        </div>
+      </aside>
+      <section className="panel graph" ref={graphRef} aria-label="ネットワーク可視化">
+        <div className="graph-header">
+          <div className="graph-title"><div><h2>関係グラフ</h2><p>固定配置プレビュー</p></div></div>
+          <div className="graph-counts" aria-live="polite"><strong>{nodes.length}<small> / {allNodes.length} 体</small></strong><span>{links.length} / {allLinks.length} エッジ</span></div>
+          {!sidebarOpen && <button onClick={() => setSidebarOpen(true)}>操作パネルを開く</button>}
+          {current && !detailsOpen && <button onClick={() => setDetailsOpen(true)}>詳細を開く</button>}
+        </div>
+        <div className="graph-stage"
+          onPointerDown={event => {
+            if (event.button !== 0 || (event.target as HTMLElement).closest('button, input, output')) return
+            dragRef.current = { pointer: event.pointerId, x: event.clientX, y: event.clientY, startX: offset.x, startY: offset.y }
+            event.currentTarget.setPointerCapture(event.pointerId)
+          }}
+          onPointerMove={event => {
+            const drag = dragRef.current
+            if (drag?.pointer === event.pointerId) setOffset({ x: drag.startX + event.clientX - drag.x, y: drag.startY + event.clientY - drag.y })
+          }}
+          onPointerUp={() => { dragRef.current = null }} onPointerCancel={() => { dragRef.current = null }} onLostPointerCapture={() => { dragRef.current = null }}>
+          <div className="graph-toolbar" role="toolbar" aria-label="グラフの操作">
+            <button aria-label="拡大" title="拡大" disabled={scale >= 2} onClick={() => setScale(Math.min(2, scale + .2))}>＋</button>
+            <output aria-label="拡大率">{Math.round(scale * 100)}%</output>
+            <button aria-label="縮小" title="縮小" disabled={scale <= .6} onClick={() => setScale(Math.max(.6, scale - .2))}>−</button>
+            <button title="全体表示" onClick={resetView}>全体表示</button>
+            <button title="表示位置のリセット" onClick={resetView}>↺<span className="sr-only">表示位置のリセット</span></button>
+            <button disabled={!document.fullscreenEnabled} onClick={toggleFullscreen} aria-label={fullscreen ? '全画面表示を終了' : '全画面表示'} title="全画面表示">⛶</button>
+            <button disabled title="力学シミュレーションの接続後に利用できます">一時停止</button>
+          </div>
+          {error ? <p className="status" role="alert">サンプルを読み込めませんでした。ページを再読み込みしてください。</p>
+            : !data ? <p className="status" role="status">読み込み中</p>
+            : !nodes.length ? <div className="empty-state" role="status"><h3>該当する登場者がいません</h3><p>検索語や選択した条件を変更してください。</p><button onClick={resetFilters}>フィルターをリセット</button></div>
+            : <div className={'graph-viewport' + (showLabels ? '' : ' hide-labels')} style={{ transform: 'translate(' + offset.x + 'px, ' + offset.y + 'px) scale(' + scale + ')' }}>
+              <div className="graph-display" style={{ '--display-node-size': nodeSize + 'px' } as React.CSSProperties}>
+                <Preview nodes={nodes} links={links} selectedId={current?.id} onSelect={selectNode} />
+              </div>
+            </div>}
+        </div>
+        {toolbarError && <p className="toolbar-error" role="alert">{toolbarError}</p>}
+        {showLegend && <InteractiveLegend cultures={catalog.cultures} kinds={catalog.kinds} selectedCultures={cultures} selectedKinds={kinds} onCultures={setCultures} onKinds={setKinds} color={color} />}
+      </section>
+      {showDetails && <aside className="panel details" aria-label="選択した登場者の詳細">
+        <div className="panel-heading"><h2>登場者の詳細</h2><button onClick={() => setDetailsOpen(false)} aria-label="詳細パネルを閉じる">×</button></div>
+        <p className="caption">{cultureNames[current.mythology] ?? current.mythology} / {kindNames[current.kind] ?? current.kind}</p>
+        <h3>{current.name}</h3><p className="node-id">{current.id}</p>
+        {current.description && <p>{current.description}</p>}
+        <h4>属性 <small>{current.domains?.length ?? 0}</small></h4>
+        <div className="tags">{current.domains?.length ? current.domains.map(tag => <button key={tag} aria-pressed={domains?.includes(tag) ?? false} onClick={() => setDomains(toggleAttribute(domains, tag))}>{tag}</button>) : <span className="muted">登録情報なし</span>}</div>
+        <h4>関連する存在 <small>{connections.length}</small></h4>
+        {connections.length ? <ul className="connection-list">{connections.map((link, index) => {
+          const other = byId.get(link.source === selectedId ? link.target : link.source)
+          return other && <li key={index}><button onClick={() => selectNode(other.id)}>{other.name}<span aria-hidden="true">↗</span></button><span>{relationNames[link.type] ?? link.type}{link.type === 'parentOf' ? (link.source === selectedId ? '（子）' : '（親）') : ''}</span></li>
+        })}</ul> : <p className="muted">現在の表示条件では関係がありません。</p>}
+        <h4>類似する存在</h4><p className="muted">類似度データは未接続です。</p>
+        {current.sourceUrl && <div className="source-block"><h4>データの出典</h4><a href={current.sourceUrl} target="_blank" rel="noreferrer">出典を開く ↗</a></div>}
+      </aside>}
+    </div>
+  </main>
 }

@@ -1,7 +1,7 @@
 :root {
   font-family: system-ui, sans-serif;
-  color: #ece7dc;
-  background: #151718;
+  color: var(--text, #ece7dc);
+  background: var(--page, #151718);
   color-scheme: dark;
 }
 
