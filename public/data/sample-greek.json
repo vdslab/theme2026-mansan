@@ -149,6 +149,65 @@
       ],
       "description": "ゼウスに挑んだ怪物。",
       "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/typhon/"
+    },
+    {
+      "id": "norse:thor",
+      "name": "Thor",
+      "mythology": "norse",
+      "kind": "deity",
+      "domains": [
+        "thunder",
+        "storms",
+        "fertility"
+      ],
+      "symbols": [
+        "mjolnir"
+      ],
+      "description": "雷と嵐を司る神。",
+      "sourceUrl": "https://mythologies.wiki/mythology/norse/entry/thor/"
+    },
+    {
+      "id": "norse:odin",
+      "name": "Odin",
+      "mythology": "norse",
+      "kind": "deity",
+      "domains": [
+        "wisdom",
+        "war",
+        "death",
+        "poetry"
+      ],
+      "symbols": null,
+      "description": "知恵や戦争を司る神。",
+      "sourceUrl": "https://mythologies.wiki/mythology/norse/entry/odin/"
+    },
+    {
+      "id": "norse:loki",
+      "name": "Loki",
+      "mythology": "norse",
+      "kind": "deity",
+      "domains": [
+        "trickery",
+        "shape-shifting",
+        "chaos"
+      ],
+      "symbols": null,
+      "description": "変身や策略に長けた存在。",
+      "sourceUrl": "https://mythologies.wiki/mythology/norse/entry/loki/"
+    },
+    {
+      "id": "norse:jormungandr",
+      "name": "Jörmungandr",
+      "mythology": "norse",
+      "kind": "monster",
+      "domains": [
+        "sea",
+        "chaos",
+        "destruction"
+      ],
+      "symbols": null,
+      "description": "海に住む巨大な蛇。",
+      "sourceUrl": "https://mythologies.wiki/mythology/norse/entry/jormungandr/"
     }
   ],
   "links": [
@@ -283,6 +342,24 @@
       "target": "greek:zeus",
       "type": "enemyOf",
       "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/typhon/"
+    },
+    {
+      "source": "norse:odin",
+      "target": "norse:thor",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/norse/entry/thor/"
+    },
+    {
+      "source": "norse:loki",
+      "target": "norse:jormungandr",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/norse/entry/jormungandr/"
+    },
+    {
+      "source": "norse:thor",
+      "target": "norse:jormungandr",
+      "type": "enemyOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/norse/entry/jormungandr/"
     }
   ]
 }
