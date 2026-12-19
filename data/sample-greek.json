@@ -1,0 +1,288 @@
+{
+  "nodes": [
+    {
+      "id": "greek:zeus",
+      "name": "Zeus",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "sky",
+        "thunder",
+        "law"
+      ],
+      "symbols": [
+        "eagle",
+        "scepter"
+      ],
+      "description": "雷を操り、神々を統べる。",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/zeus/"
+    },
+    {
+      "id": "greek:hera",
+      "name": "Hera",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "marriage",
+        "family"
+      ],
+      "symbols": [
+        "scepter",
+        "peacock"
+      ],
+      "description": "婚姻と家庭を守る女神。",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/hera/"
+    },
+    {
+      "id": "greek:demeter",
+      "name": "Demeter",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "harvest",
+        "agriculture",
+        "fertility",
+        "law"
+      ],
+      "symbols": [
+        "wheat",
+        "torch"
+      ],
+      "description": "穀物の実りを司る。",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/demeter/"
+    },
+    {
+      "id": "greek:hestia",
+      "name": "Hestia",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "hearth",
+        "family"
+      ],
+      "symbols": [
+        "flame"
+      ],
+      "description": "家庭の炉に宿る火を守る。",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/hestia/"
+    },
+    {
+      "id": "greek:poseidon",
+      "name": "Poseidon",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "sea"
+      ],
+      "symbols": [
+        "trident"
+      ],
+      "description": "海を治め、三叉の矛を振るう。",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/poseidon/graph/"
+    },
+    {
+      "id": "greek:hades",
+      "name": "Hades",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "underworld"
+      ],
+      "symbols": null,
+      "description": "冥界を治める神。",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/hades/graph/"
+    },
+    {
+      "id": "greek:rhea",
+      "name": "Rhea",
+      "mythology": "greek",
+      "kind": "titan",
+      "domains": [
+        "motherhood",
+        "fertility"
+      ],
+      "symbols": [
+        "lions"
+      ],
+      "description": "ゼウスを隠して育てた母。",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/rhea/"
+    },
+    {
+      "id": "greek:kronos",
+      "name": "Kronos",
+      "mythology": "greek",
+      "kind": "titan",
+      "domains": [
+        "sovereignty",
+        "harvest"
+      ],
+      "symbols": [
+        "sickle"
+      ],
+      "description": "子に王位を奪われることを恐れたティタン。",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/kronos/"
+    },
+    {
+      "id": "greek:ares",
+      "name": "Ares",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "war"
+      ],
+      "symbols": null,
+      "description": "戦いを司るゼウスとヘラの子。",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/ares/graph/"
+    },
+    {
+      "id": "greek:typhon",
+      "name": "Typhon",
+      "mythology": "greek",
+      "kind": "monster",
+      "domains": [
+        "storms",
+        "volcanism"
+      ],
+      "symbols": [
+        "Mount",
+        "Etna"
+      ],
+      "description": "ゼウスに挑んだ怪物。",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/typhon/"
+    }
+  ],
+  "links": [
+    {
+      "source": "greek:rhea",
+      "target": "greek:zeus",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/rhea/"
+    },
+    {
+      "source": "greek:kronos",
+      "target": "greek:zeus",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/rhea/"
+    },
+    {
+      "source": "greek:rhea",
+      "target": "greek:hera",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/rhea/"
+    },
+    {
+      "source": "greek:kronos",
+      "target": "greek:hera",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/rhea/"
+    },
+    {
+      "source": "greek:zeus",
+      "target": "greek:hera",
+      "type": "siblingOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/zeus/"
+    },
+    {
+      "source": "greek:rhea",
+      "target": "greek:demeter",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/rhea/"
+    },
+    {
+      "source": "greek:kronos",
+      "target": "greek:demeter",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/rhea/"
+    },
+    {
+      "source": "greek:zeus",
+      "target": "greek:demeter",
+      "type": "siblingOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/zeus/"
+    },
+    {
+      "source": "greek:rhea",
+      "target": "greek:hestia",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/rhea/"
+    },
+    {
+      "source": "greek:kronos",
+      "target": "greek:hestia",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/rhea/"
+    },
+    {
+      "source": "greek:zeus",
+      "target": "greek:hestia",
+      "type": "siblingOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/zeus/"
+    },
+    {
+      "source": "greek:rhea",
+      "target": "greek:poseidon",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/rhea/"
+    },
+    {
+      "source": "greek:kronos",
+      "target": "greek:poseidon",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/rhea/"
+    },
+    {
+      "source": "greek:zeus",
+      "target": "greek:poseidon",
+      "type": "siblingOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/zeus/"
+    },
+    {
+      "source": "greek:rhea",
+      "target": "greek:hades",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/rhea/"
+    },
+    {
+      "source": "greek:kronos",
+      "target": "greek:hades",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/rhea/"
+    },
+    {
+      "source": "greek:zeus",
+      "target": "greek:hades",
+      "type": "siblingOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/zeus/"
+    },
+    {
+      "source": "greek:rhea",
+      "target": "greek:kronos",
+      "type": "spouseOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/rhea/"
+    },
+    {
+      "source": "greek:zeus",
+      "target": "greek:hera",
+      "type": "spouseOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/hera/"
+    },
+    {
+      "source": "greek:zeus",
+      "target": "greek:ares",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/ares/graph/"
+    },
+    {
+      "source": "greek:hera",
+      "target": "greek:ares",
+      "type": "parentOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/ares/graph/"
+    },
+    {
+      "source": "greek:typhon",
+      "target": "greek:zeus",
+      "type": "enemyOf",
+      "sourceUrl": "https://mythologies.wiki/mythology/greek/entry/typhon/"
+    }
+  ]
+}
