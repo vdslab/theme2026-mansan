@@ -1,0 +1,6441 @@
+{
+  "nodes": [
+    {
+      "id": "Q112",
+      "name": "Mars",
+      "nameJa": "マールス",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q11451",
+        "Q198"
+      ],
+      "traits": null,
+      "images": [
+        "Berlin - Brandenburger Tor - Mars cropped.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話における戦と農耕の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q112"
+    },
+    {
+      "id": "Q1150",
+      "name": "Mercury",
+      "nameJa": "メルクリウス",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q12356615",
+        "Q2727213",
+        "Q696819"
+      ],
+      "traits": null,
+      "images": [
+        "Mercure by Augustin Pajou.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話の商人や旅人の守護神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1150"
+    },
+    {
+      "id": "Q19312",
+      "name": "Raet-Tawy",
+      "nameJa": null,
+      "mythology": "egyptian",
+      "kind": "deity",
+      "domains": [
+        "Q525"
+      ],
+      "traits": null,
+      "images": [
+        "Hathor.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ancient Egyptian solar goddess",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q19312"
+    },
+    {
+      "id": "Q32102",
+      "name": "Ceres",
+      "nameJa": "ケレース",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q11451",
+        "Q1956046",
+        "Q2995529",
+        "Q964401"
+      ],
+      "traits": null,
+      "images": [
+        "Ceres of Mérida (cropped).jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q32102"
+    },
+    {
+      "id": "Q34201",
+      "name": "Zeus",
+      "nameJa": "ゼウス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q33741",
+        "Q83301"
+      ],
+      "traits": null,
+      "images": [
+        "Jupiter J1a.jpg",
+        "Marble statue of Zeus in the Archaeological Museum of Olympia, Greece (51223275498).jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシャ神話の最高神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201"
+    },
+    {
+      "id": "Q35500",
+      "name": "Aphrodite",
+      "nameJa": "アプロディーテー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q316",
+        "Q7242"
+      ],
+      "traits": null,
+      "images": [
+        "Aphrodite8.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の神、オリュンポス十二神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q35500"
+    },
+    {
+      "id": "Q37122",
+      "name": "Athena",
+      "nameJa": "アテーナー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q11451",
+        "Q11642",
+        "Q192296",
+        "Q198",
+        "Q799"
+      ],
+      "traits": null,
+      "images": [
+        "Bust Athena Velletri Glyptothek Munich 213.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神、オリュンポス十二神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q37122"
+    },
+    {
+      "id": "Q38012",
+      "name": "Hera",
+      "nameJa": "ヘーラー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q34581",
+        "Q7560",
+        "Q8445",
+        "Q964401"
+      ],
+      "traits": null,
+      "images": [
+        "Hera Campana Louvre Ma2283.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q38012"
+    },
+    {
+      "id": "Q40730",
+      "name": "Demeter",
+      "nameJa": "デーメーテール",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q11451",
+        "Q36133",
+        "Q964401"
+      ],
+      "traits": null,
+      "images": [
+        "(Venice) Demeter in the Museo archeologico nazionale.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q40730"
+    },
+    {
+      "id": "Q40901",
+      "name": "Ares",
+      "nameJa": "アレース",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q198"
+      ],
+      "traits": null,
+      "images": [
+        "Ο Άρης (Borghese-Λούβρου).jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話に登場する戦を司る神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q40901"
+    },
+    {
+      "id": "Q41127",
+      "name": "Poseidon",
+      "nameJa": "ポセイドーン",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q1265288",
+        "Q165",
+        "Q7944"
+      ],
+      "traits": null,
+      "images": [
+        "Poseidon sculpture Copenhagen 2005.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシャ神話に登場する海神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q41127"
+    },
+    {
+      "id": "Q41419",
+      "name": "Hestia",
+      "nameJa": "ヘスティアー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q3196",
+        "Q38695",
+        "Q585473",
+        "Q699405",
+        "Q720398"
+      ],
+      "traits": null,
+      "images": [
+        "Hestia - Wellesley College - DSC09634.JPG"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話に登場する炉の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q41419"
+    },
+    {
+      "id": "Q41484",
+      "name": "Hermes",
+      "nameJa": "ヘルメース",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q12356615",
+        "Q3562775",
+        "Q601401"
+      ],
+      "traits": null,
+      "images": [
+        "Hermes Logios Altemps Inv8624 n2bb.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の神、オリュンポス十二神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q41484"
+    },
+    {
+      "id": "Q41680",
+      "name": "Dionysus",
+      "nameJa": "ディオニューソス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q213376",
+        "Q282"
+      ],
+      "traits": null,
+      "images": [
+        "Dionysos Louvre Ma87 n2.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話に登場する豊穣とブドウ酒と酩酊の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q41680"
+    },
+    {
+      "id": "Q42891",
+      "name": "クリシュナ",
+      "nameJa": "クリシュナ",
+      "mythology": "hindu",
+      "kind": "unknown",
+      "domains": [
+        "Q316"
+      ],
+      "traits": null,
+      "images": [
+        "Ragamala, Krishna flutes beneath a banana tree (6125129456).jpg",
+        "Sri Mariamman Temple Singapore 2 amk.jpg"
+      ],
+      "weapons": [
+        "Q19892595",
+        "Q2723173"
+      ],
+      "symbols": null,
+      "description": "ヒンドゥー教の神、ヴィシュヌの化身",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q42891"
+    },
+    {
+      "id": "Q42952",
+      "name": "Thor",
+      "nameJa": "トール",
+      "mythology": "norse",
+      "kind": "deity",
+      "domains": [
+        "Q83301"
+      ],
+      "traits": null,
+      "images": [
+        "Thor (Walhall).png"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "北欧神話に登場する主神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q42952"
+    },
+    {
+      "id": "Q44384",
+      "name": "Hephaestus",
+      "nameJa": "ヘーパイストス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q193057",
+        "Q3196",
+        "Q8072"
+      ],
+      "traits": null,
+      "images": [
+        "Hephaistos Thetis at Kylix by the Foundry Painter Antikensammlung Berlin F2294.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の神、オリュンポス十二神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q44384"
+    },
+    {
+      "id": "Q47652",
+      "name": "Venus",
+      "nameJa": "ウェヌス",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q1312",
+        "Q1527023",
+        "Q154136",
+        "Q316",
+        "Q7242",
+        "Q866081"
+      ],
+      "traits": null,
+      "images": [
+        "Venus Arles.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話の愛と美の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q47652"
+    },
+    {
+      "id": "Q58838",
+      "name": "Saraswati",
+      "nameJa": "サラスヴァティー",
+      "mythology": "hindu",
+      "kind": "unknown",
+      "domains": [
+        "Q638",
+        "Q735",
+        "Q9081"
+      ],
+      "traits": null,
+      "images": [
+        "Saraswati.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ヒンドゥー教の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q58838"
+    },
+    {
+      "id": "Q62548",
+      "name": "Forseti",
+      "nameJa": "フォルセティ",
+      "mythology": "norse",
+      "kind": "deity",
+      "domains": [
+        "Q13189320",
+        "Q454",
+        "Q5167661",
+        "Q7949"
+      ],
+      "traits": null,
+      "images": [
+        "Forseti zu Gericht sitzend.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "北欧神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q62548"
+    },
+    {
+      "id": "Q79999",
+      "name": "Uranus",
+      "nameJa": "ウーラノス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q527"
+      ],
+      "traits": null,
+      "images": [
+        "Mutilasi Uranus.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q79999"
+    },
+    {
+      "id": "Q84122",
+      "name": "Horus",
+      "nameJa": "ホルス",
+      "mythology": "egyptian",
+      "kind": "unknown",
+      "domains": [
+        "Q11573140",
+        "Q527"
+      ],
+      "traits": null,
+      "images": [
+        "Horus standing.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "エジプトの神々の中で最も古く、最も偉大で、最も多様化した神の一つ",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q84122"
+    },
+    {
+      "id": "Q94066",
+      "name": "Eileithyia",
+      "nameJa": "エイレイテュイア",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q34581"
+      ],
+      "traits": null,
+      "images": [
+        "Amphora birth Athena Louvre F32.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q94066"
+    },
+    {
+      "id": "Q102884",
+      "name": "Mnemosyne",
+      "nameJa": "ムネーモシュネー",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q492"
+      ],
+      "traits": null,
+      "images": [
+        "Mnemosyne (color) Rossetti.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q102884"
+    },
+    {
+      "id": "Q105019",
+      "name": "Phobos",
+      "nameJa": "ポボス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q44619"
+      ],
+      "traits": null,
+      "images": [
+        "Gigantomachy Staatliche Antikensammlungen 1553.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "personification of fear in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q105019"
+    },
+    {
+      "id": "Q106240",
+      "name": "Deimos",
+      "nameJa": "デイモス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q516626"
+      ],
+      "traits": null,
+      "images": [
+        "Deimos-e-phoboslllll.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話に登場する恐怖の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q106240"
+    },
+    {
+      "id": "Q125046",
+      "name": "Juno",
+      "nameJa": "ユーノー",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q14819852",
+        "Q42008",
+        "Q8445",
+        "Q866081"
+      ],
+      "traits": null,
+      "images": [
+        "Juno Sospita Statue.jpg",
+        "Statue de Junon, Louvre, Ma 485, trois quarts.JPG"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q125046"
+    },
+    {
+      "id": "Q126916",
+      "name": "Minerva",
+      "nameJa": "ミネルウァ",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q1294787",
+        "Q37226",
+        "Q43109919",
+        "Q49757"
+      ],
+      "traits": null,
+      "images": [
+        "Statue de la déesse Minerve - Musée du Louvre (Ma 332).jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q126916"
+    },
+    {
+      "id": "Q128335",
+      "name": "Indra",
+      "nameJa": "インドラ",
+      "mythology": "hindu",
+      "kind": "deity",
+      "domains": [
+        "Q83301"
+      ],
+      "traits": null,
+      "images": [
+        "SAHASRAKHSYA AHALYA.jpg",
+        "Tiruchchirappalli painting Indra (cropped).jpg",
+        "Wooden Indra and Brahma Deva 03.JPG"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ヒンドゥー教の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q128335"
+    },
+    {
+      "id": "Q130227",
+      "name": "Aten",
+      "nameJa": "アテン",
+      "mythology": "egyptian",
+      "kind": "deity",
+      "domains": [
+        "Q525"
+      ],
+      "traits": null,
+      "images": [
+        "Aten.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ancient Egyptian god",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q130227"
+    },
+    {
+      "id": "Q130274",
+      "name": "Astarte",
+      "nameJa": "アスタルト",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q198",
+        "Q3043188",
+        "Q964401"
+      ],
+      "traits": null,
+      "images": [
+        "Astarte Syriaca.jpg",
+        "Babylonska astartefigurer, naken, Nordisk familjebok.png"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Middle Eastern goddess, worshipped from the Bronze Age through classical antiquity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q130274"
+    },
+    {
+      "id": "Q131203",
+      "name": "Nyx",
+      "nameJa": "ニュクス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q575"
+      ],
+      "traits": null,
+      "images": [
+        "BnF MS Gr139 folio 435 verso - detail - Nyx.jpg",
+        "William-Adolphe Bouguereau (1825-1905) - La Nuit (1883).jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131203"
+    },
+    {
+      "id": "Q131474",
+      "name": "Freyr",
+      "nameJa": "フレイ",
+      "mythology": "norse",
+      "kind": "deity",
+      "domains": [
+        "Q11663",
+        "Q200535"
+      ],
+      "traits": null,
+      "images": [
+        "Freyr art.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "北欧神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131474"
+    },
+    {
+      "id": "Q131575",
+      "name": "Hecate",
+      "nameJa": "ヘカテー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q1058800",
+        "Q81741"
+      ],
+      "traits": null,
+      "images": [
+        "Hecate Chiaramonti Inv1922.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131575"
+    },
+    {
+      "id": "Q131585",
+      "name": "Selene",
+      "nameJa": "セレーネー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q405"
+      ],
+      "traits": null,
+      "images": [
+        "Brygos Painter 370 10 Selene - gigantomachy (03).jpg",
+        "Clipeus Selene Terme.jpg",
+        "Girodet - Sommeil Endymion.jpg",
+        "Luna statue.jpg",
+        "Selene and Endymion by Ubaldo Gandolfi.jpg",
+        "The Seven Planets - Luna, the Moon.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131585"
+    },
+    {
+      "id": "Q131795",
+      "name": "Seth",
+      "nameJa": "セト",
+      "mythology": "egyptian",
+      "kind": "deity",
+      "domains": [
+        "Q124490",
+        "Q1787424",
+        "Q182878",
+        "Q198",
+        "Q473741",
+        "Q79871",
+        "Q83301"
+      ],
+      "traits": null,
+      "images": [
+        "Set.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "エジプト神話における神の一柱",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131795"
+    },
+    {
+      "id": "Q132127",
+      "name": "カーリー",
+      "nameJa": "カーリー",
+      "mythology": "hindu",
+      "kind": "unknown",
+      "domains": [
+        "Q11379",
+        "Q11471"
+      ],
+      "traits": null,
+      "images": [
+        "Kali by Raja Ravi Varma.jpg"
+      ],
+      "weapons": [
+        "Q12791"
+      ],
+      "symbols": null,
+      "description": "ヒンドゥー教の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q132127"
+    },
+    {
+      "id": "Q133147",
+      "name": "Loki",
+      "nameJa": "ロキ",
+      "mythology": "norse",
+      "kind": "deity",
+      "domains": [
+        "Q170028",
+        "Q332970"
+      ],
+      "traits": null,
+      "images": [
+        "Gosforth Cross Loki and Sigyn.jpg",
+        "Loki Stone, St. Stephen's Church, Kirkby Stephen 03.jpg",
+        "Processed SAM loki.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "北欧神話に登場する悪戯好きの神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q133147"
+    },
+    {
+      "id": "Q134270",
+      "name": "Helios",
+      "nameJa": "ヘーリオス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q525"
+      ],
+      "traits": null,
+      "images": [
+        "Architrave with sculpted metope showing sun god Helios in a quadriga; from temple of Athena at Troy, ca 300-280 BCE; Altes Museum, Berlin (25308440197) (cropped) 1.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話に登場する太陽神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q134270"
+    },
+    {
+      "id": "Q140001",
+      "name": "Eris",
+      "nameJa": "エリス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q107289411",
+        "Q21142351",
+        "Q2447975"
+      ],
+      "traits": null,
+      "images": [
+        "Eris Antikensammlung Berlin F1775.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q140001"
+    },
+    {
+      "id": "Q143188",
+      "name": "Yum Kaax",
+      "nameJa": "ヤム・カァシュ",
+      "mythology": "maya",
+      "kind": "deity",
+      "domains": [
+        "Q213753"
+      ],
+      "traits": null,
+      "images": [
+        "Maya Hieroglyphs Fig 06.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "マヤ神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q143188"
+    },
+    {
+      "id": "Q145915",
+      "name": "Nekhbet",
+      "nameJa": "ネクベト",
+      "mythology": "egyptian",
+      "kind": "unknown",
+      "domains": [
+        "Q203751"
+      ],
+      "traits": null,
+      "images": [
+        "Nekhbet (Goddess).svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "エジプト神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q145915"
+    },
+    {
+      "id": "Q149197",
+      "name": "Xochipilli",
+      "nameJa": "ショチピリ",
+      "mythology": "aztec",
+      "kind": "unknown",
+      "domains": [
+        "Q11410",
+        "Q2257941",
+        "Q506",
+        "Q735"
+      ],
+      "traits": null,
+      "images": [
+        "Xochipilli 1.jpg",
+        "Xochipilli Viveros.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Aztec deity of art, games and flowers",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q149197"
+    },
+    {
+      "id": "Q159168",
+      "name": "Themis",
+      "nameJa": "テミス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q13189320",
+        "Q1559849"
+      ],
+      "traits": null,
+      "images": [
+        "HK Central Statue Square Legislative Council Building n Themis s.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q159168"
+    },
+    {
+      "id": "Q161419",
+      "name": "Oceanus",
+      "nameJa": "オーケアノス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q107549003"
+      ],
+      "traits": null,
+      "images": [
+        "Oceanus IstArchMu764c.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419"
+    },
+    {
+      "id": "Q163920",
+      "name": "Adonis",
+      "nameJa": "アドーニス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q36963",
+        "Q7242",
+        "Q775842"
+      ],
+      "traits": null,
+      "images": [
+        "Adonis Mazarin Louvre MR239.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek god of beauty and desire",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q163920"
+    },
+    {
+      "id": "Q165023",
+      "name": "Nike",
+      "nameJa": "ニーケー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q50000"
+      ],
+      "traits": null,
+      "images": [
+        "Niké Éphèse.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシャ神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q165023"
+    },
+    {
+      "id": "Q167685",
+      "name": "Janus",
+      "nameJa": "ヤーヌス",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q1135449",
+        "Q11471",
+        "Q167312",
+        "Q21263223",
+        "Q529711",
+        "Q53060",
+        "Q59627780",
+        "Q777671"
+      ],
+      "traits": null,
+      "images": [
+        "Janus-Vatican.JPG",
+        "Museo-etrusco-di-villa-giulia---giano 32493359611 o.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q167685"
+    },
+    {
+      "id": "Q169040",
+      "name": "Nephthys",
+      "nameJa": "ネフティス",
+      "mythology": "egyptian",
+      "kind": "unknown",
+      "domains": [
+        "Q830431"
+      ],
+      "traits": null,
+      "images": [
+        "Nepthys.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "エジプト神話に登場する女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q169040"
+    },
+    {
+      "id": "Q170471",
+      "name": "Maat",
+      "nameJa": "マアト",
+      "mythology": "egyptian",
+      "kind": "unknown",
+      "domains": [
+        "Q5167661"
+      ],
+      "traits": null,
+      "images": [
+        "Maat.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "エジプト神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q170471"
+    },
+    {
+      "id": "Q172713",
+      "name": "Tyr",
+      "nameJa": "テュール",
+      "mythology": "norse",
+      "kind": "deity",
+      "domains": [
+        "Q198",
+        "Q5167661"
+      ],
+      "traits": null,
+      "images": [
+        "Tyr-brakteaten från Naglum, Trollhättan (SHM 1164) tecknad.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ドイツ神話、北欧神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q172713"
+    },
+    {
+      "id": "Q178417",
+      "name": "Eos",
+      "nameJa": "エーオース",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q11326182",
+        "Q525",
+        "Q635954"
+      ],
+      "traits": null,
+      "images": [
+        "Eos utgjutande morgondaggen, Nordisk familjebok.png"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の暁の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q178417"
+    },
+    {
+      "id": "Q178710",
+      "name": "Vesta",
+      "nameJa": "ウェスタ",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q182995",
+        "Q7743",
+        "Q8436"
+      ],
+      "traits": null,
+      "images": [
+        "Vesta-Roma.jpg",
+        "VestalinAtriumVestae.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話に登場する健康、家庭を司る女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q178710"
+    },
+    {
+      "id": "Q178831",
+      "name": "Aurora",
+      "nameJa": "アウローラ",
+      "mythology": "roman",
+      "kind": "deity",
+      "domains": [
+        "Q11326182",
+        "Q525"
+      ],
+      "traits": null,
+      "images": [
+        "Aurora — Pantheum mythicum, ed. 5ª (BL).jpg",
+        "William-Adolphe Bouguereau (1825-1905) - Dawn (1881).jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "goddess of dawn in Roman mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q178831"
+    },
+    {
+      "id": "Q179818",
+      "name": "Quetzalcoatl",
+      "nameJa": "ケツァルコアトル",
+      "mythology": "aztec",
+      "kind": "monster",
+      "domains": null,
+      "traits": [
+        "mythological-serpent"
+      ],
+      "images": [
+        "Quetzalcoatl.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "アステカ神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q179818"
+    },
+    {
+      "id": "Q180222",
+      "name": "Amphitrite",
+      "nameJa": "アムピトリーテー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q165"
+      ],
+      "traits": null,
+      "images": [
+        "Amphitrite Devaulx cour Carree Louvre.jpg",
+        "Amphitrite Penteskouphia Louvre MNC208.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話に登場する海神ポセイドーンの妃",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q180222"
+    },
+    {
+      "id": "Q185747",
+      "name": "Nemesis",
+      "nameJa": "ネメシス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q186361"
+      ],
+      "traits": null,
+      "images": [
+        "Statue Nemesis Louvre Ma4873.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q185747"
+    },
+    {
+      "id": "Q188236",
+      "name": "Cybele",
+      "nameJa": "キュベレー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q7860"
+      ],
+      "traits": null,
+      "images": [
+        "Cibeles con Palacio de Linares closeup.jpg",
+        "Cybele Getty Villa 57.AA.19.jpg",
+        "Cybele formiae.jpg",
+        "Fuente de Cibeles - 01.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "アナトリアの大地母神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q188236"
+    },
+    {
+      "id": "Q189347",
+      "name": "Hypnos",
+      "nameJa": "ヒュプノス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q35831"
+      ],
+      "traits": null,
+      "images": [
+        "Waterhouse-sleep and his half-brother death-1874.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q189347"
+    },
+    {
+      "id": "Q189726",
+      "name": "Enki",
+      "nameJa": "エンキ",
+      "mythology": "mesopotamian",
+      "kind": "unknown",
+      "domains": [
+        "Q210065"
+      ],
+      "traits": null,
+      "images": [
+        "Copia de Enki.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "god in Sumerian mythology; god of ritual wisdom",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q189726"
+    },
+    {
+      "id": "Q190563",
+      "name": "Pontus",
+      "nameJa": "ポントス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q4918"
+      ],
+      "traits": null,
+      "images": [
+        "ConstantaPontos.JPG"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q190563"
+    },
+    {
+      "id": "Q190565",
+      "name": "Metis",
+      "nameJa": "メーティス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q799"
+      ],
+      "traits": null,
+      "images": [
+        "Winged goddess Louvre F32.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話に登場する知性の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q190565"
+    },
+    {
+      "id": "Q192107",
+      "name": "Hemera",
+      "nameJa": "ヘーメラー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q16491",
+        "Q52643"
+      ],
+      "traits": null,
+      "images": [
+        "Aphrodisias Museum Hemera or Day 4627.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシャ神話に登場する昼の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q192107"
+    },
+    {
+      "id": "Q194012",
+      "name": "Morpheus",
+      "nameJa": "モルペウス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q36348"
+      ],
+      "traits": null,
+      "images": [
+        "René-Antoine Houasse - Morpheus Awakening as Iris Draws Near, 1690.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q194012"
+    },
+    {
+      "id": "Q199647",
+      "name": "Thanatos",
+      "nameJa": "タナトス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q4"
+      ],
+      "traits": null,
+      "images": [
+        "Euphronios krater side A MET L.2006.10.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q199647"
+    },
+    {
+      "id": "Q199959",
+      "name": "Bragi",
+      "nameJa": "ブラギ",
+      "mythology": "norse",
+      "kind": "deity",
+      "domains": [
+        "Q482"
+      ],
+      "traits": null,
+      "images": [
+        "Idunn and Bragi by Blommer.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "北欧神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q199959"
+    },
+    {
+      "id": "Q202257",
+      "name": "Hygieia",
+      "nameJa": "ヒュギエイア",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q12147"
+      ],
+      "traits": null,
+      "images": [
+        "Arte romana, igiea, II secolo da un originale greco del 360 ac.JPG"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話に登場する健康、衛生を司る女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q202257"
+    },
+    {
+      "id": "Q205251",
+      "name": "Plutus",
+      "nameJa": "プルートス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q200535"
+      ],
+      "traits": null,
+      "images": [
+        "Eirene Ploutos Glyptothek Munich 219 n4.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek god of wealth",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q205251"
+    },
+    {
+      "id": "Q206561",
+      "name": "Perun",
+      "nameJa": "ペルーン",
+      "mythology": "slavic",
+      "kind": "deity",
+      "domains": [
+        "Q198",
+        "Q2857578",
+        "Q83301"
+      ],
+      "traits": null,
+      "images": [
+        "Perun Gromoverzhecz by Andrey Shishkin.jpg",
+        "Перун.1998г.смеш.,тех.,бум.40,5х27,5.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "スラヴ神話の主神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q206561"
+    },
+    {
+      "id": "Q207368",
+      "name": "Echo",
+      "nameJa": "エーコー",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q182767"
+      ],
+      "traits": null,
+      "images": [
+        "Alexandre Cabanel - Echo.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の精霊",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q207368"
+    },
+    {
+      "id": "Q207435",
+      "name": "Taweret",
+      "nameJa": "タウエレト",
+      "mythology": "egyptian",
+      "kind": "unknown",
+      "domains": [
+        "Q34581",
+        "Q964401"
+      ],
+      "traits": null,
+      "images": [
+        "Taweret.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "エジプト神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q207435"
+    },
+    {
+      "id": "Q210871",
+      "name": "Atë",
+      "nameJa": "アーテー",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q7302543"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q210871"
+    },
+    {
+      "id": "Q213479",
+      "name": "Ull",
+      "nameJa": "ウル",
+      "mythology": "norse",
+      "kind": "deity",
+      "domains": [
+        "Q108429",
+        "Q12375604",
+        "Q14300548",
+        "Q36963"
+      ],
+      "traits": null,
+      "images": [
+        "Uller by W. Heine.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "北欧神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q213479"
+    },
+    {
+      "id": "Q214987",
+      "name": "Eirene",
+      "nameJa": "エイレーネー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q454"
+      ],
+      "traits": null,
+      "images": [
+        "Eirene von Knaus.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話に登場する平和を司る女神。ホーライの1神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q214987"
+    },
+    {
+      "id": "Q219412",
+      "name": "Huitzilopochtli",
+      "nameJa": "ウィツィロポチトリ",
+      "mythology": "aztec",
+      "kind": "unknown",
+      "domains": [
+        "Q198",
+        "Q33741"
+      ],
+      "traits": null,
+      "images": [
+        "Huitzilopochtli telleriano.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "アステカ神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q219412"
+    },
+    {
+      "id": "Q237224",
+      "name": "Bia",
+      "nameJa": "ビアー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q124490"
+      ],
+      "traits": null,
+      "images": [
+        "Henry Fuseli - Hephaestus, Bia and Crato Securing Prometheus on Mount Caucasus - Google Art Project.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q237224"
+    },
+    {
+      "id": "Q244032",
+      "name": "Skaði",
+      "nameJa": "スカジ",
+      "mythology": "norse",
+      "kind": "deity",
+      "domains": [
+        "Q108429",
+        "Q12375604",
+        "Q36963"
+      ],
+      "traits": null,
+      "images": [
+        "Ed0009.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "北欧神話の巨人",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q244032"
+    },
+    {
+      "id": "Q250060",
+      "name": "Taranis",
+      "nameJa": "タラニス",
+      "mythology": "celtic",
+      "kind": "deity",
+      "domains": [
+        "Q83301"
+      ],
+      "traits": null,
+      "images": [
+        "Taranis Jupiter with wheel and thunderbolt Le Chatelet Gourzon Haute Marne.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Celtic god of thunder",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q250060"
+    },
+    {
+      "id": "Q255116",
+      "name": "Ogun",
+      "nameJa": "オグン",
+      "mythology": "yoruba",
+      "kind": "unknown",
+      "domains": [
+        "Q953045"
+      ],
+      "traits": null,
+      "images": [
+        "Divinité Ogou à Abomey.jpg",
+        "Statue of Ogun shrine at the Sacred Grove Of Oshun.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "orisha, god of war in the Yoruba mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q255116"
+    },
+    {
+      "id": "Q279639",
+      "name": "Xolotl",
+      "nameJa": "ショロトル",
+      "mythology": "aztec",
+      "kind": "deity",
+      "domains": [
+        "Q83301"
+      ],
+      "traits": null,
+      "images": [
+        "Xolotl.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Aztec god",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q279639"
+    },
+    {
+      "id": "Q282628",
+      "name": "Salus",
+      "nameJa": "サルス",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q9208267"
+      ],
+      "traits": null,
+      "images": [
+        "As-Aelia Flaccilla-antioch RIC 62.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess of wellbeing",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q282628"
+    },
+    {
+      "id": "Q290861",
+      "name": "Erra",
+      "nameJa": "エッラ (神)",
+      "mythology": "mesopotamian",
+      "kind": "unknown",
+      "domains": [
+        "Q1096108",
+        "Q198",
+        "Q4"
+      ],
+      "traits": null,
+      "images": [
+        "Amulet to ward off plague.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "babylonian deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q290861"
+    },
+    {
+      "id": "Q308902",
+      "name": "Victoria",
+      "nameJa": "ウィクトーリア",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q50000"
+      ],
+      "traits": null,
+      "images": [
+        "Victoria Goldelse Siegessaeule Berlin.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話に登場する勝利の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q308902"
+    },
+    {
+      "id": "Q332246",
+      "name": "Ananke",
+      "nameJa": "アナンケー",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q190258",
+        "Q216774"
+      ],
+      "traits": null,
+      "images": [
+        "Ananka i Mojre.JPG",
+        "The Spindle of Necessity Platonic model of Planetary Orbits.png"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "personification of inevitability, compulsion and necessity in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q332246"
+    },
+    {
+      "id": "Q334447",
+      "name": "Kratos",
+      "nameJa": "クラトス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q25107"
+      ],
+      "traits": null,
+      "images": [
+        "Kratos by John Flaxman.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q334447"
+    },
+    {
+      "id": "Q336496",
+      "name": "Mímir",
+      "nameJa": "ミーミル",
+      "mythology": "norse",
+      "kind": "deity",
+      "domains": [
+        "Q799"
+      ],
+      "traits": null,
+      "images": [
+        "Oden vid Mims lik.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "北欧神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q336496"
+    },
+    {
+      "id": "Q346547",
+      "name": "Adad",
+      "nameJa": "アダド",
+      "mythology": "mesopotamian",
+      "kind": "deity",
+      "domains": [
+        "Q83301"
+      ],
+      "traits": null,
+      "images": [
+        "Stele adad.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Mesopotamian deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q346547"
+    },
+    {
+      "id": "Q366533",
+      "name": "Adranus",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q3196"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Sicilian fire deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q366533"
+    },
+    {
+      "id": "Q386563",
+      "name": "Ōyamatsumi",
+      "nameJa": "オオヤマツミ",
+      "mythology": "japanese",
+      "kind": "deity",
+      "domains": [
+        "Q8502"
+      ],
+      "traits": null,
+      "images": [
+        "Ooyamatsumi shinbutsu-zue.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "日本神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q386563"
+    },
+    {
+      "id": "Q389611",
+      "name": "Jurōjin",
+      "nameJa": "寿老人",
+      "mythology": "japanese",
+      "kind": "unknown",
+      "domains": [
+        "Q1066907"
+      ],
+      "traits": null,
+      "images": [
+        "Jurojin with deer.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "中国の伝説上の人物で七福神の一柱",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q389611"
+    },
+    {
+      "id": "Q391089",
+      "name": "Alala",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q1433428"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "personification of the war cry in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q391089"
+    },
+    {
+      "id": "Q391379",
+      "name": "Achelous",
+      "nameJa": "アケローオス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q203923"
+      ],
+      "traits": null,
+      "images": [
+        "Herakles Achelous Louvre G365.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "river god in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q391379"
+    },
+    {
+      "id": "Q391553",
+      "name": "Agathodaemon",
+      "nameJa": "アガトダイモーン",
+      "mythology": "greek",
+      "kind": "monster",
+      "domains": null,
+      "traits": [
+        "mythological-serpent"
+      ],
+      "images": [
+        "Antinoos-Agathodaimon Antikensammlung Berlin Sk361.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシャ神話のダイモーン",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q391553"
+    },
+    {
+      "id": "Q399744",
+      "name": "Maya death gods",
+      "nameJa": "ア・プチ",
+      "mythology": "maya",
+      "kind": "deity",
+      "domains": [
+        "Q4"
+      ],
+      "traits": null,
+      "images": [
+        "God A Ah Puch (Kimi).jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "マヤ神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q399744"
+    },
+    {
+      "id": "Q421672",
+      "name": "Dedun",
+      "nameJa": "デドゥン神",
+      "mythology": "egyptian",
+      "kind": "unknown",
+      "domains": [
+        "Q273131"
+      ],
+      "traits": null,
+      "images": [
+        "Atum.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Egyptian deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q421672"
+    },
+    {
+      "id": "Q455602",
+      "name": "Amaterasu",
+      "nameJa": "天照大神",
+      "mythology": "japanese",
+      "kind": "deity",
+      "domains": [
+        "Q525"
+      ],
+      "traits": null,
+      "images": [
+        "Amaterasu cave crop.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "日本の皇室の祖先神で太陽を司る神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q455602"
+    },
+    {
+      "id": "Q465875",
+      "name": "Dike",
+      "nameJa": "ディケー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q5167661"
+      ],
+      "traits": null,
+      "images": [
+        "AstraeaVSH.JPG"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話に登場する正義の女神。ホーライの1神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q465875"
+    },
+    {
+      "id": "Q506770",
+      "name": "Hymen",
+      "nameJa": "ヒュメナイオス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q8445"
+      ],
+      "traits": null,
+      "images": [
+        "Hymen by Thomas Wilmer Dewing, oil and gold leaf on panel in gilt wood frame 1884-6.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek god of marriage ceremonies",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q506770"
+    },
+    {
+      "id": "Q520188",
+      "name": "Nammu",
+      "nameJa": "ナンム",
+      "mythology": "mesopotamian",
+      "kind": "monster",
+      "domains": null,
+      "traits": [
+        "mythological-serpent"
+      ],
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Primeval Mesopotamian goddess",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q520188"
+    },
+    {
+      "id": "Q522290",
+      "name": "Vár",
+      "nameJa": "ヴァール",
+      "mythology": "norse",
+      "kind": "deity",
+      "domains": [
+        "Q93288"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "北欧神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q522290"
+    },
+    {
+      "id": "Q572133",
+      "name": "Anteros",
+      "nameJa": "アンテロース",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q316"
+      ],
+      "traits": null,
+      "images": [
+        "Eros-piccadilly-circus.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "The God of Selfless Love in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q572133"
+    },
+    {
+      "id": "Q582177",
+      "name": "Virtus",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q7935246"
+      ],
+      "traits": null,
+      "images": [
+        "Dea Virtus.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman deity and personification of bravery and military strength",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q582177"
+    },
+    {
+      "id": "Q586088",
+      "name": "Omoikane",
+      "nameJa": "オモイカネ",
+      "mythology": "japanese",
+      "kind": "deity",
+      "domains": [
+        "Q799"
+      ],
+      "traits": null,
+      "images": [
+        "Omoikane drawn by William Aston.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "日本神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q586088"
+    },
+    {
+      "id": "Q604898",
+      "name": "Lucina",
+      "nameJa": "ルキナ",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q34581"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess of childbirth",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q604898"
+    },
+    {
+      "id": "Q605797",
+      "name": "Aceso",
+      "nameJa": "アケソー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q1581290"
+      ],
+      "traits": null,
+      "images": [
+        "Relief in form of a shrine Wellcome L0007388EB cropped white-balanced.png"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek goddess of healing",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q605797"
+    },
+    {
+      "id": "Q611171",
+      "name": "Peitho",
+      "nameJa": "ペイトー",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q1231428"
+      ],
+      "traits": null,
+      "images": [
+        "Pompejanischer Maler um 25 v. Chr. 001.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話に登場する女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q611171"
+    },
+    {
+      "id": "Q617977",
+      "name": "Apate",
+      "nameJa": "アパテー",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q4925193"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q617977"
+    },
+    {
+      "id": "Q622781",
+      "name": "Asopus",
+      "nameJa": "アーソーポス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q2737429"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q622781"
+    },
+    {
+      "id": "Q624783",
+      "name": "Bubona",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q4767951"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q624783"
+    },
+    {
+      "id": "Q641632",
+      "name": "Nüwa",
+      "nameJa": "女媧",
+      "mythology": "chinese",
+      "kind": "monster",
+      "domains": null,
+      "traits": [
+        "mythological-serpent"
+      ],
+      "images": [
+        "Anonymous-Fuxi and Nüwa2.jpg",
+        "Anonymous-Fuxi and Nüwa3.jpg",
+        "Fuxi et Nüwa.jpg",
+        "Shanhaijing Nüwa Mends the Heavens.svg",
+        "Taiwan Nu wa 01.jpg",
+        "Xiaoyuncong nvwa.jpg",
+        "女娲补天全景 - panoramio.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "古代中国神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q641632"
+    },
+    {
+      "id": "Q644201",
+      "name": "Kuraokami",
+      "nameJa": "淤加美神",
+      "mythology": "japanese",
+      "kind": "monster",
+      "domains": null,
+      "traits": [
+        "dragon",
+        "mythological-serpent"
+      ],
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "日本神話に登場する神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q644201"
+    },
+    {
+      "id": "Q645312",
+      "name": "Bacchus",
+      "nameJa": "バックス",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q213376",
+        "Q282"
+      ],
+      "traits": null,
+      "images": [
+        "Baco, por Caravaggio.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ancient Roman deity of wine",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q645312"
+    },
+    {
+      "id": "Q654596",
+      "name": "Sól",
+      "nameJa": "ソール",
+      "mythology": "norse",
+      "kind": "deity",
+      "domains": [
+        "Q525"
+      ],
+      "traits": null,
+      "images": [
+        "Sunna.JPG"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "北欧神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q654596"
+    },
+    {
+      "id": "Q655419",
+      "name": "Arduinna",
+      "nameJa": "アルデュイナ",
+      "mythology": "celtic",
+      "kind": "unknown",
+      "domains": [
+        "Q151985"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Celtic goddess of the forest",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q655419"
+    },
+    {
+      "id": "Q676834",
+      "name": "Carpo",
+      "nameJa": "カルポー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q24384"
+      ],
+      "traits": null,
+      "images": [
+        "Carpo-hora, I secolo dc, (Uffizi) 03.JPG"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q676834"
+    },
+    {
+      "id": "Q684225",
+      "name": "Carmenta",
+      "nameJa": "カルメンタ",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q11016",
+        "Q14819852",
+        "Q185196",
+        "Q214267",
+        "Q34581",
+        "Q7560"
+      ],
+      "traits": null,
+      "images": [
+        "Carmenta-Nicostrata.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess of childbirth and prophecy",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q684225"
+    },
+    {
+      "id": "Q685243",
+      "name": "Nilus",
+      "nameJa": "ネイロス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q3392"
+      ],
+      "traits": null,
+      "images": [
+        "New Wing, Vatican Museums (25497052238).jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "god of the Nile river in Greek mythology, son of Oceanus and Tethys",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q685243"
+    },
+    {
+      "id": "Q719665",
+      "name": "Inari",
+      "nameJa": "稲荷神",
+      "mythology": "japanese",
+      "kind": "unknown",
+      "domains": [
+        "Q734080"
+      ],
+      "traits": null,
+      "images": [
+        "A man confronted with an apparition of the Fox goddess.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "日本の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q719665"
+    },
+    {
+      "id": "Q731274",
+      "name": "Palioxis",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q101574237",
+        "Q198"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek war divinity, Pursuit, mentioned by Hesiod",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q731274"
+    },
+    {
+      "id": "Q747657",
+      "name": "Enyo",
+      "nameJa": "エニューオー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q1361229",
+        "Q17781833",
+        "Q198"
+      ],
+      "traits": null,
+      "images": [
+        "Image of Enyo the Goddess- 2014-04-16 07-17.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q747657"
+    },
+    {
+      "id": "Q752213",
+      "name": "Chalchiuhtlicue",
+      "nameJa": "チャルチウィトリクエ",
+      "mythology": "aztec",
+      "kind": "unknown",
+      "domains": [
+        "Q165",
+        "Q283",
+        "Q35856",
+        "Q4022",
+        "Q47521",
+        "Q5604583",
+        "Q81054"
+      ],
+      "traits": null,
+      "images": [
+        "Chalchiutlicue rios.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Aztec goddess",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q752213"
+    },
+    {
+      "id": "Q768072",
+      "name": "Kukulkan",
+      "nameJa": "ククルカン",
+      "mythology": "maya",
+      "kind": "monster",
+      "domains": null,
+      "traits": [
+        "mythological-serpent"
+      ],
+      "images": [
+        "Kukulkan (reconstructed).jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "マヤ神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q768072"
+    },
+    {
+      "id": "Q781780",
+      "name": "Bonus Eventus",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q11451"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q781780"
+    },
+    {
+      "id": "Q795080",
+      "name": "Ugajin",
+      "nameJa": "宇賀神",
+      "mythology": "japanese",
+      "kind": "deity",
+      "domains": [
+        "Q7214166",
+        "Q964401"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Japanese deity taking the form of a snake with a human head, variably an elderly man or woman's head",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q795080"
+    },
+    {
+      "id": "Q797424",
+      "name": "Nuba",
+      "nameJa": null,
+      "mythology": "chinese",
+      "kind": "unknown",
+      "domains": [
+        "Q43059"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "drought goddess from Chinese mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q797424"
+    },
+    {
+      "id": "Q831577",
+      "name": "Britomartis",
+      "nameJa": "ブリトマルティス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q36963"
+      ],
+      "traits": null,
+      "images": [
+        "Email Limoges Spiegelrückseite Minos und Britomaris makffm WMH8.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Minoan goddess of mountains and hunting",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q831577"
+    },
+    {
+      "id": "Q835976",
+      "name": "Epona",
+      "nameJa": "エポナ",
+      "mythology": "celtic",
+      "kind": "unknown",
+      "domains": [
+        "Q1265288"
+      ],
+      "traits": null,
+      "images": [
+        "Epona.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Celtic goddess of horses",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q835976"
+    },
+    {
+      "id": "Q844469",
+      "name": "Uttu",
+      "nameJa": "ウットゥ",
+      "mythology": "mesopotamian",
+      "kind": "deity",
+      "domains": [
+        "Q115128259",
+        "Q192296"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Sumerian goddess of weaving",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q844469"
+    },
+    {
+      "id": "Q859392",
+      "name": "Ops",
+      "nameJa": "オプス",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q2488752",
+        "Q964401"
+      ],
+      "traits": null,
+      "images": [
+        "Livia statue.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess of earth and fertility",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q859392"
+    },
+    {
+      "id": "Q864020",
+      "name": "Kek",
+      "nameJa": "クク",
+      "mythology": "egyptian",
+      "kind": "unknown",
+      "domains": [
+        "Q204170"
+      ],
+      "traits": null,
+      "images": [
+        "Kek god.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ancient Egyptian deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q864020"
+    },
+    {
+      "id": "Q868923",
+      "name": "Consus",
+      "nameJa": "コーンスス",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q2995529"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman god of grains",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q868923"
+    },
+    {
+      "id": "Q903273",
+      "name": "Notus",
+      "nameJa": "ノトス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q1356232"
+      ],
+      "traits": null,
+      "images": [
+        "Αέρηδες - Νότος 6558.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシャ神話に登場する南風の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q903273"
+    },
+    {
+      "id": "Q911084",
+      "name": "Alpheus",
+      "nameJa": "アルペイオス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q941745"
+      ],
+      "traits": null,
+      "images": [
+        "Picart alpheus arethusa.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q911084"
+    },
+    {
+      "id": "Q921527",
+      "name": "Brizo",
+      "nameJa": "ブリゾー (ギリシア神話)",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q331432"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ancient Greek goddess",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q921527"
+    },
+    {
+      "id": "Q930167",
+      "name": "Sopdet",
+      "nameJa": "ソプデト",
+      "mythology": "egyptian",
+      "kind": "unknown",
+      "domains": [
+        "Q1519552"
+      ],
+      "traits": null,
+      "images": [
+        "Sopdet.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "エジプト神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q930167"
+    },
+    {
+      "id": "Q936324",
+      "name": "Coyolxauhqui",
+      "nameJa": "コヨルシャウキ",
+      "mythology": "aztec",
+      "kind": "unknown",
+      "domains": [
+        "Q405"
+      ],
+      "traits": null,
+      "images": [
+        "Coyolxauhqui en el Museo Nacional de Antropología.JPG",
+        "Coyolxāuhqui.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Aztec goddess",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q936324"
+    },
+    {
+      "id": "Q939440",
+      "name": "Dragon King",
+      "nameJa": "竜王",
+      "mythology": "chinese",
+      "kind": "unknown",
+      "domains": [
+        "Q15324",
+        "Q43059",
+        "Q7925"
+      ],
+      "traits": null,
+      "images": [
+        "海龍王, British Museum.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "仏教におけるナーガの王、又は中国における龍族の王が人格化した神格",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q939440"
+    },
+    {
+      "id": "Q949290",
+      "name": "Enipeus",
+      "nameJa": "エニーペウス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q256390"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q949290"
+    },
+    {
+      "id": "Q966042",
+      "name": "Postverta",
+      "nameJa": "ポストウェルタ",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q192630",
+        "Q34581"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q966042"
+    },
+    {
+      "id": "Q975581",
+      "name": "Philotes",
+      "nameJa": "ピロテース",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q1124198"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q975581"
+    },
+    {
+      "id": "Q978079",
+      "name": "Harmonia",
+      "nameJa": "ハルモニアー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q784068"
+      ],
+      "traits": null,
+      "images": [
+        "הרמוניה וקדמוס הנחש.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話に登場する女神　調和を司る",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q978079"
+    },
+    {
+      "id": "Q1052301",
+      "name": "Geras",
+      "nameJa": "ゲーラス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q191089"
+      ],
+      "traits": null,
+      "images": [
+        "Pelike Geras Louvre G234 n2.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1052301"
+    },
+    {
+      "id": "Q1053307",
+      "name": "Ophion",
+      "nameJa": "オピーオーン",
+      "mythology": "greek",
+      "kind": "monster",
+      "domains": null,
+      "traits": [
+        "mythological-serpent"
+      ],
+      "images": [
+        "Orphic-egg.png"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシャ神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1053307"
+    },
+    {
+      "id": "Q1054437",
+      "name": "Yamata no Orochi",
+      "nameJa": "ヤマタノオロチ",
+      "mythology": "japanese",
+      "kind": "monster",
+      "domains": null,
+      "traits": [
+        "dragon",
+        "mythological-serpent"
+      ],
+      "images": [
+        "Japanese fairy tale series. no.9. YAMATA NO OROCHI.10.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "日本神話の怪物",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1054437"
+    },
+    {
+      "id": "Q1058253",
+      "name": "Chaac",
+      "nameJa": "チャク",
+      "mythology": "maya",
+      "kind": "deity",
+      "domains": [
+        "Q83301"
+      ],
+      "traits": null,
+      "images": [
+        "Maya Chaac.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "マヤ神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1058253"
+    },
+    {
+      "id": "Q1084868",
+      "name": "Lyssa",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q505619"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek spirit of mad rage and frenzy",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1084868"
+    },
+    {
+      "id": "Q1088421",
+      "name": "Ninkasi",
+      "nameJa": null,
+      "mythology": "mesopotamian",
+      "kind": "deity",
+      "domains": [
+        "Q44",
+        "Q47146337"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Sumerian goddess of beer",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1088421"
+    },
+    {
+      "id": "Q1102307",
+      "name": "Lady Justice",
+      "nameJa": "ユースティティア",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q13189320",
+        "Q5167661"
+      ],
+      "traits": null,
+      "images": [
+        "Statua Iustitiae.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話の正義の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1102307"
+    },
+    {
+      "id": "Q1107286",
+      "name": "Futsunushi",
+      "nameJa": "経津主神",
+      "mythology": "japanese",
+      "kind": "deity",
+      "domains": [
+        "Q1768697"
+      ],
+      "traits": null,
+      "images": [
+        "経津主尊 Futsunushi by 八島岳亭 Yashima Gakutei.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "日本神話に登場する神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1107286"
+    },
+    {
+      "id": "Q1128502",
+      "name": "Imsety",
+      "nameJa": "イムセティ",
+      "mythology": "egyptian",
+      "kind": "unknown",
+      "domains": [
+        "Q332285"
+      ],
+      "traits": null,
+      "images": [
+        "Imsety.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "古代エジプトの神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1128502"
+    },
+    {
+      "id": "Q1129330",
+      "name": "Ebisu",
+      "nameJa": "えびす",
+      "mythology": "japanese",
+      "kind": "unknown",
+      "domains": [
+        "Q180538"
+      ],
+      "traits": null,
+      "images": [
+        "FMIB 52020 Ebisu, the Fish-god of Japan, bearing a Red Tai.jpeg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "七福神の一柱",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1129330"
+    },
+    {
+      "id": "Q1129855",
+      "name": "Libertas",
+      "nameJa": "リーベルタース",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q2979"
+      ],
+      "traits": null,
+      "images": [
+        "Böcklin Die Freiheit 1891.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話における自由の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1129855"
+    },
+    {
+      "id": "Q1132674",
+      "name": "Pax",
+      "nameJa": "パークス",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q454"
+      ],
+      "traits": null,
+      "images": [
+        "Statue of the goddess Pax (Pavlovsk Garden, St Petersburg, Russia).jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess of peace",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1132674"
+    },
+    {
+      "id": "Q1141220",
+      "name": "Hapy (Son of Horus)",
+      "nameJa": "ハピ",
+      "mythology": "egyptian",
+      "kind": "unknown",
+      "domains": [
+        "Q332285"
+      ],
+      "traits": null,
+      "images": [
+        "Hapy (son of Horus).svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "古代エジプトの神で、ホルスの息子",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1141220"
+    },
+    {
+      "id": "Q1144144",
+      "name": "Dažbog",
+      "nameJa": "ダジボーグ",
+      "mythology": "slavic",
+      "kind": "deity",
+      "domains": [
+        "Q525"
+      ],
+      "traits": null,
+      "images": [
+        "Дажбог.1998г.смеш.тех., бум.40,5х28.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "スラヴ神話の太陽神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1144144"
+    },
+    {
+      "id": "Q1144150",
+      "name": "Jarilo",
+      "nameJa": "ヤリーロ",
+      "mythology": "slavic",
+      "kind": "deity",
+      "domains": [
+        "Q525"
+      ],
+      "traits": null,
+      "images": [
+        "Donetsk step 04 kudlaenko.jpg",
+        "Yarilo by Andrey Shishkin.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "スラヴ神話・民間信仰に登場する春・太陽・豊穣を司る神格的存在",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1144150"
+    },
+    {
+      "id": "Q1145491",
+      "name": "Liber",
+      "nameJa": "リーベル",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q104687",
+        "Q11451",
+        "Q213376",
+        "Q22692",
+        "Q253140",
+        "Q282",
+        "Q2979",
+        "Q964401",
+        "Q9715"
+      ],
+      "traits": null,
+      "images": [
+        "Liber & Libera.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman god of wine and fertility",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1145491"
+    },
+    {
+      "id": "Q1158902",
+      "name": "Sangarius",
+      "nameJa": "サンガリオス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q217466"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1158902"
+    },
+    {
+      "id": "Q1164867",
+      "name": "Duamutef",
+      "nameJa": "ドゥアムトエフ",
+      "mythology": "egyptian",
+      "kind": "unknown",
+      "domains": [
+        "Q332285"
+      ],
+      "traits": null,
+      "images": [
+        "Duamutef.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "古代エジプトの神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1164867"
+    },
+    {
+      "id": "Q1199937",
+      "name": "Sol",
+      "nameJa": "ソール",
+      "mythology": "roman",
+      "kind": "deity",
+      "domains": [
+        "Q525"
+      ],
+      "traits": null,
+      "images": [
+        "Buste d'applique de la divinité romaine Sol.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1199937"
+    },
+    {
+      "id": "Q1231574",
+      "name": "Fei Lian",
+      "nameJa": "飛廉",
+      "mythology": "chinese",
+      "kind": "deity",
+      "domains": [
+        "Q8094"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "中国神話における風神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1231574"
+    },
+    {
+      "id": "Q1235172",
+      "name": "Luna",
+      "nameJa": "ルーナ",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q405"
+      ],
+      "traits": null,
+      "images": [
+        "Clipeus Selene Terme.jpg",
+        "The Seven Planets - Luna, the Moon.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess of the Moon",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1235172"
+    },
+    {
+      "id": "Q1245211",
+      "name": "Thallo",
+      "nameJa": "タロー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q24384"
+      ],
+      "traits": null,
+      "images": [
+        "The Spring by Franz Xaver Winterhalter.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシア神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1245211"
+    },
+    {
+      "id": "Q1250207",
+      "name": "Antevorta",
+      "nameJa": "アンテウォルタ",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q344",
+        "Q813687"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1250207"
+    },
+    {
+      "id": "Q1252904",
+      "name": "Ra",
+      "nameJa": "ラー",
+      "mythology": "egyptian",
+      "kind": "deity",
+      "domains": [
+        "Q525"
+      ],
+      "traits": null,
+      "images": [
+        "Ra Enthroned in the Tomb of Roy.jpg",
+        "Re-Horakhty.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "エジプト神話の中心である太陽神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1252904"
+    },
+    {
+      "id": "Q1344074",
+      "name": "Qebehsenuef",
+      "nameJa": "ケベフセヌエフ",
+      "mythology": "egyptian",
+      "kind": "unknown",
+      "domains": [
+        "Q332285"
+      ],
+      "traits": null,
+      "images": [
+        "Qebehsenuef.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "古代エジプトの神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1344074"
+    },
+    {
+      "id": "Q1365927",
+      "name": "Oizys",
+      "nameJa": "オイジュス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q154430",
+        "Q2809148",
+        "Q3317029",
+        "Q4340209",
+        "Q5780945",
+        "Q750652"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "goddess of misery in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1365927"
+    },
+    {
+      "id": "Q1375734",
+      "name": "Lethe",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q1377840"
+      ],
+      "traits": null,
+      "images": [
+        "Wilhelm Wandschneider - Lethe (Modell).JPG"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "daughter of Eris in Greek mythology, personification of oblivion",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1375734"
+    },
+    {
+      "id": "Q1399384",
+      "name": "Februus",
+      "nameJa": "フェブルウス",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q1060201",
+        "Q154365",
+        "Q4"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1399384"
+    },
+    {
+      "id": "Q1417974",
+      "name": "Ixtab",
+      "nameJa": "イシュタム",
+      "mythology": "maya",
+      "kind": "unknown",
+      "domains": [
+        "Q10737"
+      ],
+      "traits": null,
+      "images": [
+        "Ixtab.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "マヤ神話の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1417974"
+    },
+    {
+      "id": "Q1425920",
+      "name": "Huehuecoyotl",
+      "nameJa": "ウェウェコヨトル",
+      "mythology": "aztec",
+      "kind": "unknown",
+      "domains": [
+        "Q11639",
+        "Q5873",
+        "Q638"
+      ],
+      "traits": null,
+      "images": [
+        "Huehuecoyotl.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "アステカ神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1425920"
+    },
+    {
+      "id": "Q1491820",
+      "name": "Galene",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q45199"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek personification of calm sea",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1491820"
+    },
+    {
+      "id": "Q1539632",
+      "name": "Pothos",
+      "nameJa": "ポトス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q6498477"
+      ],
+      "traits": null,
+      "images": [
+        "Pothos Louvre Ma541.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek divinity, desire/yearning personified",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1539632"
+    },
+    {
+      "id": "Q1651665",
+      "name": "Nox",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q575"
+      ],
+      "traits": null,
+      "images": [
+        "Luca Giordano 009.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "goddess in Roman mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1651665"
+    },
+    {
+      "id": "Q1656495",
+      "name": "Ila",
+      "nameJa": "イラー",
+      "mythology": "hindu",
+      "kind": "deity",
+      "domains": [
+        "Q128"
+      ],
+      "traits": null,
+      "images": [
+        "Budhadeva.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "androgyne in Hindu mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1656495"
+    },
+    {
+      "id": "Q1761983",
+      "name": "Xihe",
+      "nameJa": "羲和",
+      "mythology": "chinese",
+      "kind": "deity",
+      "domains": [
+        "Q525"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "中国神話の太陽神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1761983"
+    },
+    {
+      "id": "Q1787973",
+      "name": "Meander",
+      "nameJa": "マイアンドロス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q211089"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek god of the Meander river in Caria",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1787973"
+    },
+    {
+      "id": "Q1796078",
+      "name": "Sati",
+      "nameJa": "サティー",
+      "mythology": "hindu",
+      "kind": "unknown",
+      "domains": [
+        "Q8445"
+      ],
+      "traits": null,
+      "images": [
+        "018 Sati Immolation (39572160495) (cropped).jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "インド神話の登場人物",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1796078"
+    },
+    {
+      "id": "Q1892398",
+      "name": "Saṃjñā",
+      "nameJa": "サラニュー",
+      "mythology": "hindu",
+      "kind": "deity",
+      "domains": [
+        "Q132"
+      ],
+      "traits": null,
+      "images": [
+        "Suryadeva.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Hindu goddess of clouds and dusk",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1892398"
+    },
+    {
+      "id": "Q1910200",
+      "name": "Leigong",
+      "nameJa": "雷神",
+      "mythology": "chinese",
+      "kind": "deity",
+      "domains": [
+        "Q83301"
+      ],
+      "traits": null,
+      "images": [
+        "Chinese woodcut, Famous medical figures; Portrait of Lei Gong Wellcome L0039316.jpg",
+        "The god of Thunder.jpg",
+        "柏山东岳庙行宫大殿雕塑.JPG",
+        "王灵官.jpg",
+        "雷公 (臺南風神廟).JPG"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Chinese god of thunder",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1910200"
+    },
+    {
+      "id": "Q1964809",
+      "name": "Nanshe",
+      "nameJa": "ナンシェ",
+      "mythology": "mesopotamian",
+      "kind": "unknown",
+      "domains": [
+        "Q14373",
+        "Q214267",
+        "Q264892"
+      ],
+      "traits": null,
+      "images": [
+        "Nanshe.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "mesopotamian goddess",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1964809"
+    },
+    {
+      "id": "Q1973150",
+      "name": "Renpet",
+      "nameJa": "レンペット",
+      "mythology": "egyptian",
+      "kind": "unknown",
+      "domains": [
+        "Q1312",
+        "Q190007",
+        "Q964401"
+      ],
+      "traits": null,
+      "images": [
+        "Renpet.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "古代エジプトの神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1973150"
+    },
+    {
+      "id": "Q1986464",
+      "name": "Tjenenyet",
+      "nameJa": null,
+      "mythology": "egyptian",
+      "kind": "deity",
+      "domains": [
+        "Q34581"
+      ],
+      "traits": null,
+      "images": [
+        "Tjenenyet.svg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Egyptian deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1986464"
+    },
+    {
+      "id": "Q2048662",
+      "name": "Pamisus",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q3100663"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "river god of Messenia",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2048662"
+    },
+    {
+      "id": "Q2088330",
+      "name": "Ashnan",
+      "nameJa": "アシュナン",
+      "mythology": "mesopotamian",
+      "kind": "unknown",
+      "domains": [
+        "Q2995529"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "mesopotamian goddess of grain",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2088330"
+    },
+    {
+      "id": "Q2122828",
+      "name": "Zhinü",
+      "nameJa": "織姫",
+      "mythology": "chinese",
+      "kind": "unknown",
+      "domains": [
+        "Q3427"
+      ],
+      "traits": null,
+      "images": [
+        "The Weaver Girl, by Zhang Ling.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "七夕伝説に登場する仙女",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2122828"
+    },
+    {
+      "id": "Q2209994",
+      "name": "Gontia",
+      "nameJa": null,
+      "mythology": "celtic",
+      "kind": "unknown",
+      "domains": [
+        "Q1296",
+        "Q701688"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Celtic goddess",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2209994"
+    },
+    {
+      "id": "Q2248816",
+      "name": "Atl",
+      "nameJa": null,
+      "mythology": "aztec",
+      "kind": "unknown",
+      "domains": [
+        "Q283"
+      ],
+      "traits": null,
+      "images": [
+        "Signo Atl.png"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "god of water in Aztec mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2248816"
+    },
+    {
+      "id": "Q2250469",
+      "name": "Praxidice",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q1712140",
+        "Q186361",
+        "Q327000"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "goddess of judicial punishment",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2250469"
+    },
+    {
+      "id": "Q2307579",
+      "name": "Camazotz",
+      "nameJa": "カマソッソ",
+      "mythology": "maya",
+      "kind": "unknown",
+      "domains": [
+        "Q115690288"
+      ],
+      "traits": null,
+      "images": [
+        "Zotz en Guate.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "マヤ神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2307579"
+    },
+    {
+      "id": "Q2364772",
+      "name": "Rati",
+      "nameJa": null,
+      "mythology": "hindu",
+      "kind": "unknown",
+      "domains": [
+        "Q1107654"
+      ],
+      "traits": null,
+      "images": [
+        "Rati.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Hindu goddess of love",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2364772"
+    },
+    {
+      "id": "Q2427516",
+      "name": "Vāc",
+      "nameJa": null,
+      "mythology": "hindu",
+      "kind": "unknown",
+      "domains": [
+        "Q52946"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "女性の名前",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2427516"
+    },
+    {
+      "id": "Q2518565",
+      "name": "Sterquilinus",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q185716",
+        "Q496",
+        "Q83323"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman god of manure",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2518565"
+    },
+    {
+      "id": "Q2527609",
+      "name": "Febris",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q38933"
+      ],
+      "traits": null,
+      "images": [
+        "Virgil Solis Febris.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess of fever and malaria",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2527609"
+    },
+    {
+      "id": "Q2548227",
+      "name": "Wang Lingguan",
+      "nameJa": "王霊官",
+      "mythology": "chinese",
+      "kind": "unknown",
+      "domains": [
+        "Q1151612",
+        "Q83301"
+      ],
+      "traits": null,
+      "images": [
+        "王灵官.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "中国道教の雷神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2548227"
+    },
+    {
+      "id": "Q2575982",
+      "name": "Rumina",
+      "nameJa": "ルーミーナ",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q174876"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess of breastfeeding",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2575982"
+    },
+    {
+      "id": "Q2620261",
+      "name": "Citlalicue",
+      "nameJa": "シトラリクエ",
+      "mythology": "aztec",
+      "kind": "unknown",
+      "domains": [
+        "Q1140835"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "aztec goddess",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2620261"
+    },
+    {
+      "id": "Q2622041",
+      "name": "Trivia",
+      "nameJa": "トリウィア",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q285783"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess of sorcery and witchcraft",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2622041"
+    },
+    {
+      "id": "Q2625996",
+      "name": "Taraka",
+      "nameJa": "ターラカー",
+      "mythology": "hindu",
+      "kind": "deity",
+      "domains": [
+        "Q129"
+      ],
+      "traits": null,
+      "images": [
+        "GuruTara (Restored).jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Hindu goddess",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2625996"
+    },
+    {
+      "id": "Q2633131",
+      "name": "Elpis",
+      "nameJa": "エルピス (ギリシア神話)",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q190507"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek mythological personification and spirit of hope",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2633131"
+    },
+    {
+      "id": "Q2633166",
+      "name": "Libera",
+      "nameJa": "リーベラ",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q11451"
+      ],
+      "traits": null,
+      "images": [
+        "Liber Pater and Libera Fresco.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "goddess of Roman mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2633166"
+    },
+    {
+      "id": "Q2703831",
+      "name": "Chalchiuhtotolin",
+      "nameJa": "チャルチウトトリン",
+      "mythology": "aztec",
+      "kind": "unknown",
+      "domains": [
+        "Q12136"
+      ],
+      "traits": null,
+      "images": [
+        "Chalchiuhtotolin BG.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Aztec god of disease and plague",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2703831"
+    },
+    {
+      "id": "Q2745502",
+      "name": "Kinich Ahau",
+      "nameJa": "キニチ・アハウ",
+      "mythology": "maya",
+      "kind": "deity",
+      "domains": [
+        "Q525"
+      ],
+      "traits": null,
+      "images": [
+        "God G Kinich Ahau 2.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "マヤ神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2745502"
+    },
+    {
+      "id": "Q2832660",
+      "name": "Alemona",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q26513",
+        "Q63177820",
+        "Q63177917"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess nourishing unborn children in the womb",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2832660"
+    },
+    {
+      "id": "Q2879107",
+      "name": "Cloacina",
+      "nameJa": "クロアキナ",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q156849"
+      ],
+      "traits": null,
+      "images": [
+        "Coins-venus-cloacina.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess or attribute of Venus, whose image was found in the Cloaca Maxima",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2879107"
+    },
+    {
+      "id": "Q2943528",
+      "name": "Caystrus",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q922382"
+      ],
+      "traits": null,
+      "images": [
+        "Statue of Caystrus.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "river god of Asia Minor",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2943528"
+    },
+    {
+      "id": "Q2972375",
+      "name": "Cihuatecayotl",
+      "nameJa": null,
+      "mythology": "aztec",
+      "kind": "unknown",
+      "domains": [
+        "Q11030327"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Aztec god of the West Wind",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2972375"
+    },
+    {
+      "id": "Q2987780",
+      "name": "Salacia",
+      "nameJa": "サラキア",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q124714",
+        "Q165",
+        "Q496805"
+      ],
+      "traits": null,
+      "images": [
+        "Herculaneum Neptune And Amphitrite.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess of salt water",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2987780"
+    },
+    {
+      "id": "Q2992411",
+      "name": "Poena",
+      "nameJa": "ポイネー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q186361"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek divinity of punishment, often plural",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2992411"
+    },
+    {
+      "id": "Q3002468",
+      "name": "Crepitus",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q1413614"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Alleged Roman god of flatulence",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3002468"
+    },
+    {
+      "id": "Q3058437",
+      "name": "Fornax",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q720398"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ancient Roman goddess",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3058437"
+    },
+    {
+      "id": "Q3071093",
+      "name": "Cipactonal",
+      "nameJa": null,
+      "mythology": "aztec",
+      "kind": "unknown",
+      "domains": [
+        "Q2868576",
+        "Q751493"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Aztec god of astrology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3071093"
+    },
+    {
+      "id": "Q3074497",
+      "name": "Fluonia",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q12171"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess of uterine blood",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3074497"
+    },
+    {
+      "id": "Q3080728",
+      "name": "Ukanomitama",
+      "nameJa": "ウカノミタマ",
+      "mythology": "japanese",
+      "kind": "deity",
+      "domains": [
+        "Q2995529"
+      ],
+      "traits": null,
+      "images": [
+        "Statue of Ukanomitama at Ozu-jinja.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "日本神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3080728"
+    },
+    {
+      "id": "Q3086735",
+      "name": "Fraus",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q28813"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess and personification of treachery and fraud",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3086735"
+    },
+    {
+      "id": "Q3088222",
+      "name": "Inuus",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q5873"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman god of animalistic mating",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3088222"
+    },
+    {
+      "id": "Q3142105",
+      "name": "Mellona",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q10987"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ancient Roman goddess",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3142105"
+    },
+    {
+      "id": "Q3178796",
+      "name": "Melinoe",
+      "nameJa": "メーリノエー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q192692"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ancient Greek goddess of propitiation",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3178796"
+    },
+    {
+      "id": "Q3312596",
+      "name": "Mictlanpachecatl",
+      "nameJa": null,
+      "mythology": "aztec",
+      "kind": "unknown",
+      "domains": [
+        "Q21332443"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Aztec god of the north wind",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3312596"
+    },
+    {
+      "id": "Q3321513",
+      "name": "Nabia",
+      "nameJa": "ナビア",
+      "mythology": "celtic",
+      "kind": "unknown",
+      "domains": [
+        "Q283",
+        "Q4022"
+      ],
+      "traits": null,
+      "images": [
+        "Fonte do Ídolo Braga.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "pre-Celtic water goddess of Indo-European origin",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3321513"
+    },
+    {
+      "id": "Q3346833",
+      "name": "Necessitas",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q111210759"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "personification of inevitability, compulsion and necessity in ancient Roman mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3346833"
+    },
+    {
+      "id": "Q3359069",
+      "name": "Oxomoco",
+      "nameJa": null,
+      "mythology": "aztec",
+      "kind": "unknown",
+      "domains": [
+        "Q12132",
+        "Q34362",
+        "Q575"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Aztec goddess of night",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3359069"
+    },
+    {
+      "id": "Q3397444",
+      "name": "Cabrakán",
+      "nameJa": "カブラカン",
+      "mythology": "maya",
+      "kind": "unknown",
+      "domains": [
+        "Q7944",
+        "Q8502"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "マヤ神話に伝わる巨人",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3397444"
+    },
+    {
+      "id": "Q3495260",
+      "name": "Disciplina",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q1315911"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "minor deity in Roman mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3495260"
+    },
+    {
+      "id": "Q3530057",
+      "name": "Tlalocayotl",
+      "nameJa": null,
+      "mythology": "aztec",
+      "kind": "unknown",
+      "domains": [
+        "Q2036212"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Aztec god of the East wind",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3530057"
+    },
+    {
+      "id": "Q3561382",
+      "name": "Huitztlampaehecatl",
+      "nameJa": null,
+      "mythology": "aztec",
+      "kind": "unknown",
+      "domains": [
+        "Q1356232"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Aztec god",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3561382"
+    },
+    {
+      "id": "Q3674301",
+      "name": "Siris",
+      "nameJa": null,
+      "mythology": "mesopotamian",
+      "kind": "deity",
+      "domains": [
+        "Q44"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Mesopotamian goddess of beer",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3674301"
+    },
+    {
+      "id": "Q3843491",
+      "name": "Maia",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "deity",
+      "domains": [
+        "Q1312"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "deities of Roman mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3843491"
+    },
+    {
+      "id": "Q3846620",
+      "name": "Amechania",
+      "nameJa": "アメカニア",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q3785625"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "in Greek mythology the spirit of helplessness",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3846620"
+    },
+    {
+      "id": "Q3899052",
+      "name": "Penia",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q10294"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek goddess and personification of poverty",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3899052"
+    },
+    {
+      "id": "Q4078991",
+      "name": "Basileia",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q7269"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek divinity, daughter of Zeus",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q4078991"
+    },
+    {
+      "id": "Q4217252",
+      "name": "Adrestia",
+      "nameJa": "アドレスティアー",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q10797504",
+        "Q124757",
+        "Q186361"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek Goddess of revolt, just retribution and sublime balance between good and evil",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q4217252"
+    },
+    {
+      "id": "Q4387856",
+      "name": "Kanayamahiko",
+      "nameJa": "金山彦神",
+      "mythology": "japanese",
+      "kind": "deity",
+      "domains": [
+        "Q820477"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "日本神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q4387856"
+    },
+    {
+      "id": "Q4694880",
+      "name": "Ah Peku Patera",
+      "nameJa": null,
+      "mythology": "maya",
+      "kind": "deity",
+      "domains": [
+        "Q83301"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "god of thunder in Maya mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q4694880"
+    },
+    {
+      "id": "Q4779733",
+      "name": "Pandemos",
+      "nameJa": "アプロディーテー・パンデーモス",
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q608"
+      ],
+      "traits": null,
+      "images": [
+        "Aphrodite Epitragia.jpg",
+        "Charles Gleyre - Venus Pandemos.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "divine epithet of Aphrodite, earthly or public",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q4779733"
+    },
+    {
+      "id": "Q4993381",
+      "name": "Puta",
+      "nameJa": "プタ",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q11451"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話の農耕神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q4993381"
+    },
+    {
+      "id": "Q5099469",
+      "name": "Chin",
+      "nameJa": null,
+      "mythology": "maya",
+      "kind": "unknown",
+      "domains": [
+        "Q6636"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Mayan god of homosexuality",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5099469"
+    },
+    {
+      "id": "Q5135536",
+      "name": "Clṻd",
+      "nameJa": null,
+      "mythology": "celtic",
+      "kind": "unknown",
+      "domains": [
+        "Q19721"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Celtic goddess",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5135536"
+    },
+    {
+      "id": "Q5195604",
+      "name": "Aeas",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q81503"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "god of the Aoos river in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5195604"
+    },
+    {
+      "id": "Q5249162",
+      "name": "Decima",
+      "nameJa": "デキマ",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q22675021"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話における運命の三女神「パルカエ」の一柱",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5249162"
+    },
+    {
+      "id": "Q5319563",
+      "name": "Dyssebeia",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q3149430"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek mythological figure",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5319563"
+    },
+    {
+      "id": "Q5530498",
+      "name": "Gelos",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q170579"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "personification of laughter in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5530498"
+    },
+    {
+      "id": "Q5864024",
+      "name": "Formido",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q44619"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess of fear, daughter of Mars and Venus",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5864024"
+    },
+    {
+      "id": "Q5891490",
+      "name": "Homonoia",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q1309409",
+        "Q17013837",
+        "Q321839"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "minor goddess of concord and unity of mind in Ancient Greek mythology,",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5891490"
+    },
+    {
+      "id": "Q5903754",
+      "name": "Horme",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q1914636"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5903754"
+    },
+    {
+      "id": "Q6073054",
+      "name": "Pertunda",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q2148678"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess of sexual penetration",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q6073054"
+    },
+    {
+      "id": "Q6080112",
+      "name": "Ishikoridome",
+      "nameJa": "イシコリドメ",
+      "mythology": "japanese",
+      "kind": "deity",
+      "domains": [
+        "Q9268371"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "日本神話に登場する神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q6080112"
+    },
+    {
+      "id": "Q6314649",
+      "name": "Jupiter Tonans",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "deity",
+      "domains": [
+        "Q83301"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q6314649"
+    },
+    {
+      "id": "Q6319263",
+      "name": "Jwala Ji",
+      "nameJa": null,
+      "mythology": "hindu",
+      "kind": "deity",
+      "domains": [
+        "Q127"
+      ],
+      "traits": null,
+      "images": [
+        "Atashgah-inscription-jackson1911.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Fire flame symbolism for Hindu Goddess",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q6319263"
+    },
+    {
+      "id": "Q6753410",
+      "name": "Manyu",
+      "nameJa": "マニウ",
+      "mythology": "hindu",
+      "kind": "deity",
+      "domains": [
+        "Q83301"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Hindu deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q6753410"
+    },
+    {
+      "id": "Q6966647",
+      "name": "Nascio",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q34581"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess of childbirth",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q6966647"
+    },
+    {
+      "id": "Q7037811",
+      "name": "Nin-Ildu",
+      "nameJa": null,
+      "mythology": "mesopotamian",
+      "kind": "deity",
+      "domains": [
+        "Q203605"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Minor mesopotamian god",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q7037811"
+    },
+    {
+      "id": "Q7039129",
+      "name": "Ninsar",
+      "nameJa": "ニンサル",
+      "mythology": "mesopotamian",
+      "kind": "deity",
+      "domains": [
+        "Q756"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "goddess of plants in Sumerian mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q7039129"
+    },
+    {
+      "id": "Q7049161",
+      "name": "Nona",
+      "nameJa": "ノーナ",
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q11995",
+        "Q216774",
+        "Q34581"
+      ],
+      "traits": null,
+      "images": [
+        "Les Parques.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "ローマ神話における運命の三女神「パルカエ」の一柱",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q7049161"
+    },
+    {
+      "id": "Q7166476",
+      "name": "Pepromene",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q216774"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "goddess for fate/destiny in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q7166476"
+    },
+    {
+      "id": "Q7188122",
+      "name": "Phrike",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q104776720"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "personification of Horror in Greek myth/drama",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q7188122"
+    },
+    {
+      "id": "Q7188515",
+      "name": "Phyllis",
+      "nameJa": "ピュリス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q123123841"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ギリシャ神話の神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q7188515"
+    },
+    {
+      "id": "Q7916823",
+      "name": "Vasio",
+      "nameJa": null,
+      "mythology": "celtic",
+      "kind": "unknown",
+      "domains": [
+        "Q3554931"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Celtic god",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q7916823"
+    },
+    {
+      "id": "Q9334903",
+      "name": "Segetia",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "deity",
+      "domains": [
+        "Q11451"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman goddess of agriculture",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q9334903"
+    },
+    {
+      "id": "Q10514702",
+      "name": "Limos",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q3535686"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "personification of famine in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q10514702"
+    },
+    {
+      "id": "Q10832412",
+      "name": "Dogoda",
+      "nameJa": null,
+      "mythology": "slavic",
+      "kind": "unknown",
+      "domains": [
+        "Q11663",
+        "Q8094"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Slavic deity of weather",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q10832412"
+    },
+    {
+      "id": "Q10948069",
+      "name": "Three Goddesses of Munakata",
+      "nameJa": "宗像三女神",
+      "mythology": "japanese",
+      "kind": "deity",
+      "domains": [
+        "Q155930"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "日本各地に祀られている三柱の女神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q10948069"
+    },
+    {
+      "id": "Q11372731",
+      "name": "Gozuryū",
+      "nameJa": "五頭竜",
+      "mythology": "japanese",
+      "kind": "monster",
+      "domains": null,
+      "traits": [
+        "dragon"
+      ],
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "神奈川県鎌倉市にすんでいたといわれる竜",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11372731"
+    },
+    {
+      "id": "Q11497364",
+      "name": "Gigeiten",
+      "nameJa": "伎芸天",
+      "mythology": "japanese",
+      "kind": "unknown",
+      "domains": [
+        "Q1970348",
+        "Q735"
+      ],
+      "traits": null,
+      "images": [
+        "Gigeiten (Akishinodera Nara).jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "仏教守護の天部",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11497364"
+    },
+    {
+      "id": "Q11580845",
+      "name": "Baihua Xianzi",
+      "nameJa": "百花仙子",
+      "mythology": "chinese",
+      "kind": "deity",
+      "domains": [
+        "Q506"
+      ],
+      "traits": null,
+      "images": [
+        "Flower Goddesses by Pan Zhenyong, 1905.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Chinese goddess",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11580845"
+    },
+    {
+      "id": "Q11909453",
+      "name": "Bistonis",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q1422238"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "nymph in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11909453"
+    },
+    {
+      "id": "Q12053109",
+      "name": "Fatum",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q216774"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q12053109"
+    },
+    {
+      "id": "Q12626619",
+      "name": "Acheron",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q13081186",
+        "Q191087"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "god of river of underworld, Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q12626619"
+    },
+    {
+      "id": "Q12651378",
+      "name": "Brychon",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q4980740"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "river god of ancient Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q12651378"
+    },
+    {
+      "id": "Q12978051",
+      "name": "Sri Ramalinga Sowdeswari Amman",
+      "nameJa": null,
+      "mythology": "hindu",
+      "kind": "unknown",
+      "domains": [
+        "Q5266496"
+      ],
+      "traits": null,
+      "images": [
+        "Sowdamma.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "Hindu deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q12978051"
+    },
+    {
+      "id": "Q17634885",
+      "name": "Mātaṅgī",
+      "nameJa": "マータンギー",
+      "mythology": "hindu",
+      "kind": "unknown",
+      "domains": [
+        "Q52946",
+        "Q638",
+        "Q735",
+        "Q737834",
+        "Q799",
+        "Q9081"
+      ],
+      "traits": null,
+      "images": [
+        "Matangi.jpg"
+      ],
+      "weapons": [
+        "Q12791"
+      ],
+      "symbols": null,
+      "description": "Tantric Hindu goddess and one of the ten Mahavidyas",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q17634885"
+    },
+    {
+      "id": "Q17996944",
+      "name": "Tmolus",
+      "nameJa": "トモーロス",
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q7878579"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "King of Lydia and husband to Omphale in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q17996944"
+    },
+    {
+      "id": "Q18206465",
+      "name": "Dies",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q16491",
+        "Q52643"
+      ],
+      "traits": null,
+      "images": [
+        "William-Adolphe Bouguereau (1825-1905) - Day (1884).jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "personification of day, and the Roman counterpart of the Greek goddess Hemera",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q18206465"
+    },
+    {
+      "id": "Q21548185",
+      "name": "Aesa",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q216774"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "name for a Fate in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q21548185"
+    },
+    {
+      "id": "Q27655557",
+      "name": "Bunene",
+      "nameJa": "ブネニ",
+      "mythology": "mesopotamian",
+      "kind": "deity",
+      "domains": [
+        "Q525"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "mesopotamian deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q27655557"
+    },
+    {
+      "id": "Q47142482",
+      "name": "Manda",
+      "nameJa": null,
+      "mythology": "hindu",
+      "kind": "deity",
+      "domains": [
+        "Q131"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Hindu goddess of dance, Chief consort of Shani",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q47142482"
+    },
+    {
+      "id": "Q48805079",
+      "name": "Caligine",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q192196"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "primordial mist as Greek divinity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q48805079"
+    },
+    {
+      "id": "Q55629914",
+      "name": "Phthisis",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "unknown",
+      "domains": [
+        "Q12567030"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "personification/daemon of rot, decay and putrefaction in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q55629914"
+    },
+    {
+      "id": "Q58618952",
+      "name": "Consevius",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "unknown",
+      "domains": [
+        "Q1379223"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Roman god of propagation and insemination",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q58618952"
+    },
+    {
+      "id": "Q65122112",
+      "name": "Yanluo Wang",
+      "nameJa": "閻羅王",
+      "mythology": "chinese",
+      "kind": "unknown",
+      "domains": [
+        "Q173324",
+        "Q1899406",
+        "Q4"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Chinese deity of death",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q65122112"
+    },
+    {
+      "id": "Q104861248",
+      "name": "Cizin",
+      "nameJa": "シジン",
+      "mythology": "maya",
+      "kind": "unknown",
+      "domains": [
+        "Q4"
+      ],
+      "traits": null,
+      "images": [
+        "AhPuch.jpg"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "マヤ神話の死神",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q104861248"
+    },
+    {
+      "id": "Q106310989",
+      "name": "Qiongxiao Niangniang",
+      "nameJa": null,
+      "mythology": "chinese",
+      "kind": "deity",
+      "domains": [
+        "Q34581"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Chinese Goddess of childbirth",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q106310989"
+    },
+    {
+      "id": "Q106990053",
+      "name": "Agathe Tyche",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q1970348"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Greek divinity, Good Fortune, with a cult in the Roman imperial period",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q106990053"
+    },
+    {
+      "id": "Q107272974",
+      "name": "Clymenus",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q154365"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "underworld god or divine epithet/aspect worshipped at Hermione",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q107272974"
+    },
+    {
+      "id": "Q107315404",
+      "name": "Nike",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q50000"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "divine epithet of Athena, of victory",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q107315404"
+    },
+    {
+      "id": "Q109288759",
+      "name": "Pseudea",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q4925193"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "personification of Lying in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q109288759"
+    },
+    {
+      "id": "Q109829489",
+      "name": "Demokratia",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q7174"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "personification of democracy, honored with statues in Athens and elsewhere",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q109829489"
+    },
+    {
+      "id": "Q115379458",
+      "name": "Acesis",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q1581290"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ancient Greek healing divinity venerated at Epidaurus",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q115379458"
+    },
+    {
+      "id": "Q115822787",
+      "name": "Deima",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q44619"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "personification of Fear worshiped in ancient Corinth",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q115822787"
+    },
+    {
+      "id": "Q122878708",
+      "name": "Byne",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q165"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "sea goddess, sea nymph, or attribute of Ino in Greek mythology",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q122878708"
+    },
+    {
+      "id": "Q126616115",
+      "name": "Chowanna",
+      "nameJa": null,
+      "mythology": "slavic",
+      "kind": "unknown",
+      "domains": [
+        "Q1455871"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "ancient Slavic goddess",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q126616115"
+    },
+    {
+      "id": "Q126913726",
+      "name": "Eiar",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q1312"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "\"spring\", one of the goddesses of seasons of the year",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q126913726"
+    },
+    {
+      "id": "Q126913727",
+      "name": "Theros",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q1313"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "\"summer\", one of the goddesses of seasons of the year",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q126913727"
+    },
+    {
+      "id": "Q126913728",
+      "name": "Pthinoporon",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q1314"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "\"autumn\", one of the goddesses of seasons of the year",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q126913728"
+    },
+    {
+      "id": "Q126913729",
+      "name": "Cheimon",
+      "nameJa": null,
+      "mythology": "greek",
+      "kind": "deity",
+      "domains": [
+        "Q1311"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "\"winter\", one of the goddesses of seasons of the year",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q126913729"
+    },
+    {
+      "id": "Q126914491",
+      "name": "Niulang",
+      "nameJa": "彦星",
+      "mythology": "chinese",
+      "kind": "unknown",
+      "domains": [
+        "Q12975"
+      ],
+      "traits": null,
+      "images": [
+        "Niulang and Zhinv (Long Corridor).JPG"
+      ],
+      "weapons": null,
+      "symbols": null,
+      "description": "七夕伝説の登場人物",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q126914491"
+    },
+    {
+      "id": "Q131178452",
+      "name": "Bimala",
+      "nameJa": null,
+      "mythology": "hindu",
+      "kind": "deity",
+      "domains": [
+        "Q1",
+        "Q11379",
+        "Q11398090",
+        "Q200535",
+        "Q336392"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "Hindu deity",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131178452"
+    },
+    {
+      "id": "Q138827239",
+      "name": "Statina",
+      "nameJa": null,
+      "mythology": "roman",
+      "kind": "deity",
+      "domains": [
+        "Q7569"
+      ],
+      "traits": null,
+      "images": null,
+      "weapons": null,
+      "symbols": null,
+      "description": "a minor Roman goddess, teaches children to stand",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q138827239"
+    }
+  ],
+  "links": [
+    {
+      "source": "Q125046",
+      "target": "Q112",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q112#P25"
+    },
+    {
+      "source": "Q112",
+      "target": "Q5864024",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q112#P40"
+    },
+    {
+      "source": "Q859392",
+      "target": "Q32102",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q32102#P25"
+    },
+    {
+      "source": "Q32102",
+      "target": "Q2633166",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q32102#P40"
+    },
+    {
+      "source": "Q178710",
+      "target": "Q32102",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q32102#P3373"
+    },
+    {
+      "source": "Q125046",
+      "target": "Q32102",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q32102#P3373"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q40901",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q35500",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q44384",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q41484",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q41680",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q94066",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q210871",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q214987",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q465875",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q747657",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q831577",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q102884",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q676834",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q1245211",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q978079",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q3178796",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q131575",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q622781",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q140001",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q37122",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q4078991",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P40"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q38012",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P3373"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q41127",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P3373"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q40730",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P3373"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q41419",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P3373"
+    },
+    {
+      "source": "Q190565",
+      "target": "Q34201",
+      "type": "spouseOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P26"
+    },
+    {
+      "source": "Q159168",
+      "target": "Q34201",
+      "type": "spouseOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P26"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q38012",
+      "type": "spouseOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34201#P26"
+    },
+    {
+      "source": "Q79999",
+      "target": "Q35500",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q35500#P22"
+    },
+    {
+      "source": "Q35500",
+      "target": "Q572133",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q35500#P40"
+    },
+    {
+      "source": "Q35500",
+      "target": "Q106240",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q35500#P40"
+    },
+    {
+      "source": "Q35500",
+      "target": "Q105019",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q35500#P40"
+    },
+    {
+      "source": "Q35500",
+      "target": "Q978079",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q35500#P40"
+    },
+    {
+      "source": "Q35500",
+      "target": "Q506770",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q35500#P40"
+    },
+    {
+      "source": "Q35500",
+      "target": "Q611171",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q35500#P40"
+    },
+    {
+      "source": "Q35500",
+      "target": "Q4217252",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q35500#P40"
+    },
+    {
+      "source": "Q35500",
+      "target": "Q44384",
+      "type": "spouseOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q35500#P26"
+    },
+    {
+      "source": "Q190565",
+      "target": "Q37122",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q37122#P25"
+    },
+    {
+      "source": "Q37122",
+      "target": "Q202257",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q37122#P40"
+    },
+    {
+      "source": "Q37122",
+      "target": "Q41127",
+      "type": "enemyOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q37122#P7047"
+    },
+    {
+      "source": "Q38012",
+      "target": "Q40901",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q38012#P40"
+    },
+    {
+      "source": "Q38012",
+      "target": "Q94066",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q38012#P40"
+    },
+    {
+      "source": "Q38012",
+      "target": "Q44384",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q38012#P40"
+    },
+    {
+      "source": "Q38012",
+      "target": "Q747657",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q38012#P40"
+    },
+    {
+      "source": "Q38012",
+      "target": "Q140001",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q38012#P40"
+    },
+    {
+      "source": "Q38012",
+      "target": "Q131575",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q38012#P40"
+    },
+    {
+      "source": "Q38012",
+      "target": "Q41419",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q38012#P3373"
+    },
+    {
+      "source": "Q38012",
+      "target": "Q41127",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q38012#P3373"
+    },
+    {
+      "source": "Q38012",
+      "target": "Q40730",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q38012#P3373"
+    },
+    {
+      "source": "Q40730",
+      "target": "Q205251",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q40730#P40"
+    },
+    {
+      "source": "Q40730",
+      "target": "Q131575",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q40730#P40"
+    },
+    {
+      "source": "Q40730",
+      "target": "Q41419",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q40730#P3373"
+    },
+    {
+      "source": "Q40730",
+      "target": "Q41127",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q40730#P3373"
+    },
+    {
+      "source": "Q40901",
+      "target": "Q572133",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q40901#P40"
+    },
+    {
+      "source": "Q40901",
+      "target": "Q106240",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q40901#P40"
+    },
+    {
+      "source": "Q40901",
+      "target": "Q105019",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q40901#P40"
+    },
+    {
+      "source": "Q40901",
+      "target": "Q978079",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q40901#P40"
+    },
+    {
+      "source": "Q40901",
+      "target": "Q4217252",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q40901#P40"
+    },
+    {
+      "source": "Q40901",
+      "target": "Q17996944",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q40901#P40"
+    },
+    {
+      "source": "Q140001",
+      "target": "Q40901",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q40901#P3373"
+    },
+    {
+      "source": "Q35500",
+      "target": "Q40901",
+      "type": "spouseOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q40901#P26"
+    },
+    {
+      "source": "Q41127",
+      "target": "Q622781",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q41127#P40"
+    },
+    {
+      "source": "Q41127",
+      "target": "Q41419",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q41127#P3373"
+    },
+    {
+      "source": "Q180222",
+      "target": "Q41127",
+      "type": "spouseOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q41127#P26"
+    },
+    {
+      "source": "Q40730",
+      "target": "Q41680",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q41680#P25"
+    },
+    {
+      "source": "Q41680",
+      "target": "Q506770",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q41680#P40"
+    },
+    {
+      "source": "Q199959",
+      "target": "Q42952",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q42952#P3373"
+    },
+    {
+      "source": "Q40901",
+      "target": "Q44384",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q44384#P3373"
+    },
+    {
+      "source": "Q47652",
+      "target": "Q5864024",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q47652#P40"
+    },
+    {
+      "source": "Q1053307",
+      "target": "Q79999",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q79999#P22"
+    },
+    {
+      "source": "Q192107",
+      "target": "Q79999",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q79999#P25"
+    },
+    {
+      "source": "Q79999",
+      "target": "Q161419",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q79999#P40"
+    },
+    {
+      "source": "Q79999",
+      "target": "Q102884",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q79999#P40"
+    },
+    {
+      "source": "Q79999",
+      "target": "Q159168",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q79999#P40"
+    },
+    {
+      "source": "Q79999",
+      "target": "Q1084868",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q79999#P40"
+    },
+    {
+      "source": "Q79999",
+      "target": "Q4078991",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q79999#P40"
+    },
+    {
+      "source": "Q190563",
+      "target": "Q79999",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q79999#P3373"
+    },
+    {
+      "source": "Q1252904",
+      "target": "Q84122",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q84122#P22"
+    },
+    {
+      "source": "Q84122",
+      "target": "Q1128502",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q84122#P40"
+    },
+    {
+      "source": "Q84122",
+      "target": "Q1141220",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q84122#P40"
+    },
+    {
+      "source": "Q84122",
+      "target": "Q1164867",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q84122#P40"
+    },
+    {
+      "source": "Q84122",
+      "target": "Q1344074",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q84122#P40"
+    },
+    {
+      "source": "Q131795",
+      "target": "Q84122",
+      "type": "enemyOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q84122#P7047"
+    },
+    {
+      "source": "Q105019",
+      "target": "Q106240",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q105019#P3373"
+    },
+    {
+      "source": "Q125046",
+      "target": "Q178710",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q125046#P3373"
+    },
+    {
+      "source": "Q190565",
+      "target": "Q126916",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q126916#P25"
+    },
+    {
+      "source": "Q131203",
+      "target": "Q185747",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131203#P40"
+    },
+    {
+      "source": "Q131203",
+      "target": "Q192107",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131203#P40"
+    },
+    {
+      "source": "Q131203",
+      "target": "Q140001",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131203#P40"
+    },
+    {
+      "source": "Q131203",
+      "target": "Q189347",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131203#P40"
+    },
+    {
+      "source": "Q131203",
+      "target": "Q194012",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131203#P40"
+    },
+    {
+      "source": "Q131203",
+      "target": "Q199647",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131203#P40"
+    },
+    {
+      "source": "Q131203",
+      "target": "Q617977",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131203#P40"
+    },
+    {
+      "source": "Q131203",
+      "target": "Q1052301",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131203#P40"
+    },
+    {
+      "source": "Q131203",
+      "target": "Q1084868",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131203#P40"
+    },
+    {
+      "source": "Q131203",
+      "target": "Q975581",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131203#P40"
+    },
+    {
+      "source": "Q131203",
+      "target": "Q1365927",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131203#P40"
+    },
+    {
+      "source": "Q131203",
+      "target": "Q18206465",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131203#P40"
+    },
+    {
+      "source": "Q4078991",
+      "target": "Q131585",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131585#P25"
+    },
+    {
+      "source": "Q131585",
+      "target": "Q178417",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131585#P3373"
+    },
+    {
+      "source": "Q131585",
+      "target": "Q134270",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131585#P3373"
+    },
+    {
+      "source": "Q1252904",
+      "target": "Q131795",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131795#P22"
+    },
+    {
+      "source": "Q131795",
+      "target": "Q169040",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131795#P3373"
+    },
+    {
+      "source": "Q131795",
+      "target": "Q169040",
+      "type": "spouseOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131795#P26"
+    },
+    {
+      "source": "Q131795",
+      "target": "Q207435",
+      "type": "spouseOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131795#P26"
+    },
+    {
+      "source": "Q134270",
+      "target": "Q178417",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q134270#P3373"
+    },
+    {
+      "source": "Q140001",
+      "target": "Q210871",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q140001#P40"
+    },
+    {
+      "source": "Q140001",
+      "target": "Q1375734",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q140001#P40"
+    },
+    {
+      "source": "Q140001",
+      "target": "Q10514702",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q140001#P40"
+    },
+    {
+      "source": "Q159168",
+      "target": "Q214987",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q159168#P40"
+    },
+    {
+      "source": "Q159168",
+      "target": "Q465875",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q159168#P40"
+    },
+    {
+      "source": "Q159168",
+      "target": "Q1245211",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q159168#P40"
+    },
+    {
+      "source": "Q159168",
+      "target": "Q676834",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q159168#P40"
+    },
+    {
+      "source": "Q159168",
+      "target": "Q161419",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q159168#P3373"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q185747",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q180222",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q190565",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q611171",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q949290",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q391379",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q685243",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q911084",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q1158902",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q1787973",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q622781",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q5195604",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q7188515",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q2943528",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q12651378",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q2048662",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q161419",
+      "target": "Q12626619",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q161419#P40"
+    },
+    {
+      "source": "Q165023",
+      "target": "Q334447",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q165023#P3373"
+    },
+    {
+      "source": "Q165023",
+      "target": "Q237224",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q165023#P3373"
+    },
+    {
+      "source": "Q131575",
+      "target": "Q167685",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q167685#P25"
+    },
+    {
+      "source": "Q1252904",
+      "target": "Q170471",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q170471#P22"
+    },
+    {
+      "source": "Q178417",
+      "target": "Q903273",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q178417#P40"
+    },
+    {
+      "source": "Q859392",
+      "target": "Q178710",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q178710#P25"
+    },
+    {
+      "source": "Q1199937",
+      "target": "Q178831",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q178831#P3373"
+    },
+    {
+      "source": "Q1235172",
+      "target": "Q178831",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q178831#P3373"
+    },
+    {
+      "source": "Q179818",
+      "target": "Q219412",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q179818#P3373"
+    },
+    {
+      "source": "Q179818",
+      "target": "Q279639",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q179818#P3373"
+    },
+    {
+      "source": "Q189347",
+      "target": "Q194012",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q189347#P40"
+    },
+    {
+      "source": "Q189347",
+      "target": "Q199647",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q189347#P3373"
+    },
+    {
+      "source": "Q189726",
+      "target": "Q1964809",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q189726#P40"
+    },
+    {
+      "source": "Q202257",
+      "target": "Q605797",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q202257#P3373"
+    },
+    {
+      "source": "Q10514702",
+      "target": "Q210871",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q210871#P3373"
+    },
+    {
+      "source": "Q109288759",
+      "target": "Q210871",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q210871#P3373"
+    },
+    {
+      "source": "Q214987",
+      "target": "Q465875",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q214987#P3373"
+    },
+    {
+      "source": "Q219412",
+      "target": "Q936324",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q219412#P3373"
+    },
+    {
+      "source": "Q237224",
+      "target": "Q334447",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q237224#P3373"
+    },
+    {
+      "source": "Q1539632",
+      "target": "Q572133",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q572133#P3373"
+    },
+    {
+      "source": "Q1910200",
+      "target": "Q641632",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q641632#P22"
+    },
+    {
+      "source": "Q1245211",
+      "target": "Q676834",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q676834#P3373"
+    },
+    {
+      "source": "Q747657",
+      "target": "Q572133",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q747657#P40"
+    },
+    {
+      "source": "Q747657",
+      "target": "Q105019",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q747657#P40"
+    },
+    {
+      "source": "Q747657",
+      "target": "Q106240",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q747657#P40"
+    },
+    {
+      "source": "Q747657",
+      "target": "Q978079",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q747657#P40"
+    },
+    {
+      "source": "Q747657",
+      "target": "Q4217252",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q747657#P40"
+    },
+    {
+      "source": "Q859392",
+      "target": "Q125046",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q859392#P40"
+    },
+    {
+      "source": "Q936324",
+      "target": "Q219412",
+      "type": "killedBy",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q936324#P157"
+    },
+    {
+      "source": "Q1250207",
+      "target": "Q966042",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q966042#P3373"
+    },
+    {
+      "source": "Q1102307",
+      "target": "Q1132674",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1132674#P25"
+    },
+    {
+      "source": "Q32102",
+      "target": "Q1145491",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1145491#P25"
+    },
+    {
+      "source": "Q1145491",
+      "target": "Q2633166",
+      "type": "spouseOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1145491#P26"
+    },
+    {
+      "source": "Q1199937",
+      "target": "Q1235172",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1199937#P3373"
+    },
+    {
+      "source": "Q1252904",
+      "target": "Q145915",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1252904#P40"
+    },
+    {
+      "source": "Q10514702",
+      "target": "Q1375734",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1375734#P3373"
+    },
+    {
+      "source": "Q35500",
+      "target": "Q1539632",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1539632#P25"
+    },
+    {
+      "source": "Q1651665",
+      "target": "Q3086735",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1651665#P40"
+    },
+    {
+      "source": "Q126914491",
+      "target": "Q2122828",
+      "type": "spouseOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2122828#P26"
+    },
+    {
+      "source": "Q131203",
+      "target": "Q2633131",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2633131#P25"
+    },
+    {
+      "source": "Q3071093",
+      "target": "Q3359069",
+      "type": "spouseOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3071093#P26"
+    },
+    {
+      "source": "Q131203",
+      "target": "Q3086735",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3086735#P25"
+    },
+    {
+      "source": "Q3846620",
+      "target": "Q3899052",
+      "type": "siblingOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3846620#P3373"
+    },
+    {
+      "source": "Q34201",
+      "target": "Q4779733",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q4779733#P22"
+    },
+    {
+      "source": "Q2250469",
+      "target": "Q5891490",
+      "type": "parentOf",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5891490#P25"
+    }
+  ]
+}

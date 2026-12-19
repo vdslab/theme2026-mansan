@@ -171,7 +171,7 @@ def prepare(raw, output, report_path):
     }
     output.parent.mkdir(parents=True, exist_ok=True)
     report_path.parent.mkdir(parents=True, exist_ok=True)
-    save_json(output, {"nodes": list(nodes.values()), "links": list(links.values())})
+    save_json(output, {"nodes": list(nodes.values()), "links": list(links.values())}, indent=2)
     save_json(report_path, report)
     return report
 

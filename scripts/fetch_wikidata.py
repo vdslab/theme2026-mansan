@@ -62,9 +62,9 @@ def request_json(endpoint, params):
         time.sleep(delay)
 
 
-def save_json(path, data):
+def save_json(path, data, *, indent=None):
     temporary = path.with_suffix(".tmp")
-    temporary.write_text(json.dumps(data, ensure_ascii=False) + "\n", encoding="utf-8")
+    temporary.write_text(json.dumps(data, ensure_ascii=False, indent=indent) + "\n", encoding="utf-8")
     temporary.replace(path)
 
 
