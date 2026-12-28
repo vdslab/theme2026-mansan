@@ -25,7 +25,11 @@ input, select, .reset { border: 1px solid #50524d; border-radius: 6px; backgroun
 .graph-modes button { font-size: 12px; padding: 6px 10px; }
 .graph-modes button[aria-pressed=true] { background: #e9ba78; color: #191c1d; }
 .compare-note { padding: 0 16px 10px; color: var(--muted); font-size: 12px; }
-.force-node { cursor: pointer; stroke: var(--surface-subtle); stroke-width: 1.5; }
+.edge.dimmed { opacity: .1; }
+.edge.highlighted { stroke-width: 3.5; }
+.force-node[data-muted=true]:not(:hover, :focus) { opacity: .22; }
+.force-node:active { cursor: grabbing; }
+.force-node { touch-action: none; user-select: none; cursor: grab; stroke: var(--surface-subtle); stroke-width: 1.5; }
 .force-node:is(:hover, :focus, [aria-pressed=true]) { stroke: var(--text); stroke-width: 3; }
 .force-node text { fill: var(--text); font-size: 13px; stroke: var(--surface-subtle); stroke-width: 3; paint-order: stroke; pointer-events: none; }
 .force-node.compact:not(:hover, :focus, [aria-pressed=true]) text,

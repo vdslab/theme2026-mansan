@@ -43,6 +43,7 @@ export default function App() {
   const [showLabels, setShowLabels] = useState(true)
   const [showLegend, setShowLegend] = useState(true)
   const [nodeSize, setNodeSize] = useState(19)
+  const [paused, setPaused] = useState(false)
   const [scale, setScale] = useState(1)
   const [offset, setOffset] = useState({ x: 0, y: 0 })
   const dragRef = useRef<{ pointer: number; x: number; y: number; startX: number; startY: number } | null>(null)
@@ -235,13 +236,14 @@ export default function App() {
             <button title="全体表示" onClick={resetView}>全体表示</button>
             <button title="表示位置のリセット" onClick={resetView}>↺<span className="sr-only">表示位置のリセット</span></button>
             <button disabled={!document.fullscreenEnabled} onClick={toggleFullscreen} aria-label={fullscreen ? '全画面表示を終了' : '全画面表示'} title="全画面表示">⛶</button>
-            <button disabled title="一時停止は未実装です">一時停止</button>
+            <button disabled={!nodes.length} onClick={() => setPaused(value => !value)}>{paused ? '再開' : '一時停止'}</button>
+            {current && <button onClick={() => setSelectedId(undefined)}>選択解除</button>}
           </div>
           {error ? <p className="status" role="alert">Wikidataを読み込めませんでした。ページを再読み込みしてください。</p>
             : !data ? <p className="status" role="status">読み込み中</p>
             : !nodes.length ? <div className="empty-state" role="status"><h3>該当する登場者がいません</h3><p>検索語や選択した条件を変更してください。</p><button onClick={resetFilters}>フィルターをリセット</button></div>
             : <div className={'graph-viewport' + (showLabels ? '' : ' hide-labels')} style={{ transform: 'translate(' + offset.x + 'px, ' + offset.y + 'px) scale(' + scale + ')' }}>
-              <Preview settings={settings} similarities={similarities} nodes={nodes} links={links} size={nodeSize} color={color} selectedId={current?.id} onSelect={selectNode} />
+              <Preview paused={paused} settings={settings} similarities={similarities} nodes={nodes} links={links} size={nodeSize} color={color} selectedId={current?.id} onSelect={selectNode} />
             </div>}
         </div>
         {toolbarError && <p className="toolbar-error" role="alert">{toolbarError}</p>}

@@ -12,7 +12,11 @@ export function nodeRadius(size: number, degree: number) {
 
 export function createSimulation(data: GraphData, size: number, similarities: SimilarityEdge[], settings: typeof defaults) {
   // D3 mutates both node coordinates and link endpoints. Keep the catalog intact.
-  const nodes = data.nodes.map(({ id }) => ({ id, degree: 0, x: NaN, y: NaN }))
+  const nodes = data.nodes.map(({ id, kind }) => ({
+    id, degree: 0, x: NaN, y: NaN, fx: null as number | null, fy: null as number | null,
+    // Bound square and triangular glyphs by their circumcircle.
+    radiusFactor: kind === 'unknown' || kind === 'monster' ? Math.SQRT2 : 1,
+  }))
   const byId = new Map(nodes.map(node => [node.id, node]))
   const similar = similarities.map(link => ({
     source: byId.get(link.source)!,
@@ -36,7 +40,7 @@ export function createSimulation(data: GraphData, size: number, similarities: Si
     // Centering the centroid alone would let disconnected nodes drift away.
     .force('x', forceX(0).strength(settings.center))
     .force('y', forceY(0).strength(settings.center))
-    .force('collision', forceCollide<(typeof nodes)[number]>(node => nodeRadius(size, node.degree) + settings.collision).iterations(3))
+    .force('collision', forceCollide<(typeof nodes)[number]>(node => nodeRadius(size, node.degree) * node.radiusFactor + settings.collision).iterations(4))
     .velocityDecay(0.4)
   return { simulation, nodes, links: edges }
 }
