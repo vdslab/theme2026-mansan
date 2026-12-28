@@ -17,18 +17,19 @@ input, select, .reset { border: 1px solid #50524d; border-radius: 6px; backgroun
 .graph-header, .legend { display: flex; gap: 12px; flex-wrap: wrap; }
 .graph-header { justify-content: space-between; }
 .graph-header p { margin: 5px 0 0; }
-.plot { position: relative; container-type: size; height: clamp(360px, 55vh, 610px); isolation: isolate; overflow: hidden; background: radial-gradient(circle, #56574c 1px, transparent 1px) 0 0 / 23px 23px, #191c1d; }
-.edge { position: absolute; height: 1px; background: #7e857e; transform-origin: left; pointer-events: none; }
-.edge.spouseOf { background: #d9a866; }
-.edge.enemyOf { background: #e58c7c; }
-.node { --node-color: #e9ba78; position: absolute; transform: translate(-50%, -10px); display: grid; justify-items: center; gap: 4px; background: none; border: 0; padding: 0; }
-.node.blue { --node-color: #8fc8e8; }
-.node span { width: 19px; height: 19px; background: var(--node-color); border-radius: 50%; }
-.node.titan span { border-radius: 2px; transform: rotate(45deg) scale(.8); }
-.node.monster span { border-radius: 0; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
-.node[aria-pressed=true] { z-index: 1; }
-.node[aria-pressed=true] strong { color: var(--node-color); outline: 1px solid currentColor; }
-.node strong { background: #191c1d; padding: 2px 4px; border-radius: 4px; font-size: 12px; white-space: nowrap; }
+.plot { display: block; padding-top: 55px; background: radial-gradient(circle, var(--border) 1px, transparent 1px) 0 0 / 23px 23px, var(--surface-subtle); }
+.edge { pointer-events: none; }
+.edge:not([stroke-dasharray]) { stroke-width: 1.6; }
+.line-key { display: inline-block; width: 14px; border-top: 3px solid; margin-right: 4px; }
+.graph-modes { display: flex; gap: 4px; }
+.graph-modes button { font-size: 12px; padding: 6px 10px; }
+.graph-modes button[aria-pressed=true] { background: #e9ba78; color: #191c1d; }
+.compare-note { padding: 0 16px 10px; color: var(--muted); font-size: 12px; }
+.force-node { cursor: pointer; stroke: var(--surface-subtle); stroke-width: 1.5; }
+.force-node:is(:hover, :focus, [aria-pressed=true]) { stroke: var(--text); stroke-width: 3; }
+.force-node text { fill: var(--text); font-size: 13px; stroke: var(--surface-subtle); stroke-width: 3; paint-order: stroke; pointer-events: none; }
+.force-node.compact:not(:hover, :focus, [aria-pressed=true]) text,
+.hide-labels .force-node text { display: none; }
 .details h3 { font-size: 28px; overflow-wrap: anywhere; }
 .details p { font-size: 13px; line-height: 1.6; }
 .details h4 { font-size: 13px; margin: 20px 0 8px; }
@@ -100,7 +101,7 @@ summary { cursor: pointer; font-size: 13px; font-weight: 600; }
 .graph-counts small { font-size: 12px; font-weight: 400; color: var(--muted); }
 .condition-bar { border-top: 1px solid var(--border); display: flex; gap: 8px; flex-wrap: wrap; align-items: center; font-size: 11px; color: var(--muted); padding: 8px 16px; }
 .condition-chip { background: var(--surface-subtle); border: 1px solid var(--border); padding: 2px 6px; border-radius: 4px; overflow-wrap: anywhere; }
-.graph-stage { position: relative; flex: 1; min-height: 300px; overflow: hidden; background: #191c1d; }
+.graph-stage { position: relative; flex: 1; min-height: 300px; overflow: hidden; background: var(--surface-subtle); }
 .graph-viewport { position: absolute; inset: 0; transform-origin: center; }
 .graph-viewport .plot { height: 100%; width: 100%; }
 .graph-toolbar { position: absolute; z-index: 5; top: 10px; left: 12px; display: flex; align-items: center; gap: 3px; border: 1px solid var(--border); padding: 4px; background: var(--surface); border-radius: 8px; box-shadow: 0 3px 12px #0002; max-width: calc(100% - 24px); flex-wrap: wrap; }
@@ -158,7 +159,6 @@ summary { cursor: pointer; font-size: 13px; font-weight: 600; }
 .graph-stage:active { cursor: grabbing; }
 .graph-stage button { cursor: pointer; }
 .graph-stage button:disabled { cursor: not-allowed; }
-.graph-viewport .node { color: #ece7dc; }
 
 .legend .gold-label, .legend .blue-label { color: var(--text); display: inline-flex; gap: 5px; align-items: center; }
 .legend i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; }
@@ -232,9 +232,6 @@ summary { cursor: pointer; font-size: 13px; font-weight: 600; }
 .force-settings { border: 0; padding-top: 18px; }
 .force-settings output { font-size: 11px; }
 .force-settings label { gap: 7px; }
-.graph-display { height: 100%; }
-.graph-display .node span { width: var(--display-node-size, 19px); height: var(--display-node-size, 19px); }
-.hide-labels .node strong { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); padding: 0; }
 .tags button { font-size: 11px; padding: 5px 8px; overflow-wrap: anywhere; }
 @media (max-width: 1100px) {
   .workspace.has-filters { grid-template-columns: 255px minmax(0, 1fr); }

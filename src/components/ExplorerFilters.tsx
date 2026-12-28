@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import type { AttributeMode, Selection } from './filterState'
-import { cultureNames, kindNames, kindShape, matches, relationNames, toggleAttribute, toggleSelection } from './filterState'
+import { cultureNames, kindNames, kindShape, matches, relationColors, relationNames, toggleAttribute, toggleSelection } from './filterState'
 
 type Props = {
   resetVersion: number; cultures: string[]; kinds: string[]; attributes: string[]; relations: string[]
@@ -80,7 +80,7 @@ export function ExplorerFilters(p: Props) {
       <h3 id="relation-heading">関係の種類</h3>
       <BulkActions onAll={() => p.onRelations(null)} onNone={() => p.onRelations([])} />
       <div className="relation-chips" role="group" aria-label="関係の種類">
-        {p.relations.map(value => <button key={value} aria-pressed={matches(p.relationSelection, value)} onClick={() => p.onRelations(toggleSelection(p.relationSelection, value, p.relations))}>{relationNames[value] ?? value}<small>{p.relationCounts[value] ?? 0}</small></button>)}
+        {p.relations.map(value => <button key={value} aria-pressed={matches(p.relationSelection, value)} onClick={() => p.onRelations(toggleSelection(p.relationSelection, value, p.relations))}><i className="line-key" style={{ color: relationColors[value] }} />{relationNames[value] ?? value}<small>{p.relationCounts[value] ?? 0}</small></button>)}
       </div>
     </section>
     <button className="reset" onClick={() => { p.onReset(); setCultureQuery(''); setAttributeQuery(''); setExpanded(false) }}>フィルターをリセット</button>

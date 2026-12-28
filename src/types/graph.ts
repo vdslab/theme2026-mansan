@@ -1,6 +1,7 @@
 export type MythNode = {
   id: string
   name: string
+  nameJa?: string | null
   mythology: string
   kind: string
   domains: string[] | null
